@@ -74,7 +74,7 @@ function getMobileNavData(lang: string, dict?: Record<string, Record<string, str
           ]
         },
         {
-          heading: tr(lang, "Yönetilen Hizmetler (MSP)", "Managed Services (MSP)"),
+          heading: tr(lang, "Yönetilen Hizmetler", "Managed Services"),
           links: [
             { title: tr(lang, "Veri Merkezi Yönetimi", "Data Center Management"), href: p("/services/managed-services#data-center"), icon: Server },
             { title: tr(lang, "7/24 İzleme & NOC", "24/7 Monitoring & NOC"), href: p("/services/managed-services#monitoring"), icon: Activity },

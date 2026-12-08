@@ -16,6 +16,7 @@ const ROUTES: { path: string; priority: number; changeFrequency: 'monthly' | 'we
   // Hizmetler
   { path: '/services/software-development', priority: 0.9, changeFrequency: 'monthly' },
   { path: '/services/managed-services', priority: 0.9, changeFrequency: 'monthly' },
+  { path: '/services/devops-cloud', priority: 0.9, changeFrequency: 'monthly' },
 
   // Sektorler
   { path: '/industries/banking', priority: 0.8, changeFrequency: 'monthly' },

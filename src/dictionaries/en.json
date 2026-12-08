@@ -15,7 +15,7 @@
       "slides": [
         {
           "title": "Powerful Technology Solutions for Critical Systems",
-          "subtitle": "BGTS provides software development, managed services, and SRE solutions for finance, telecom, and large-scale enterprises with a force of 1400+ engineers.",
+          "subtitle": "BGTS provides software development, DevOps & Cloud, and managed services for finance, defense, retail, and telecom organizations with 1,400+ engineers.",
           "ctaText": "Explore Our Services",
           "ctaText2": "Talk to Our Experts"
         },
@@ -48,7 +48,7 @@
     },
     "servicesSummary": {
       "heading": "Your Reliable Technology Partner\nat Corporate Scale",
-      "description": "With our 30+ years of experience and 1000+ projects, we confidently grow your operations.",
+      "description": "With our 30+ years of experience and 1,500+ projects, we confidently grow your operations.",
       "stats": [
         { "val": "30+", "label": "Years of Experience" },
         { "val": "1,400+", "label": "Engineers" },
@@ -145,7 +145,7 @@
     },
     "links": {
       "managedServices": "Managed Services",
-      "devops": "DevOps & SRE",
+      "devops": "DevOps & Cloud",
       "softwareDev": "Software Development",
       "banking": "Banking & Finance",
       "defense": "Defense Industry",
@@ -1449,8 +1449,8 @@
       "phonePlaceholder": "+90 212 XXX XX XX",
       "message": "Your Message",
       "messagePlaceholder": "Write your message here...",
-      "consent": "I consent to the processing of my personal data in accordance with GDPR/KVKK.",
-      "consentBold": "GDPR/KVKK",
+      "consent": "I have read the Privacy Notice regarding the processing of my personal data.",
+      "consentBold": "Privacy Notice",
       "submit": "Send Message",
       "submitting": "Sending..."
     },
@@ -1535,7 +1535,7 @@
       "etrading": "E-Trading & Market Data",
       "telecom": "Telecom & Digital Communication",
       "fraud": "Fraud & Risk & AI Verification",
-      "msp": "Managed Services (MSP)",
+      "msp": "Managed Services",
       "dataCenter": "Data Center Management",
       "monitoring": "24/7 Monitoring & NOC",
       "endUser": "End-User & Device Management"
@@ -1602,10 +1602,6 @@
         {
           "val": "550+",
           "label": "Expert Employees"
-        },
-        {
-          "val": "8/10",
-          "label": "Leading Banks"
         }
       ]
     },
@@ -1792,7 +1788,7 @@
   "defense": {
     "hero": {
       "title": "Reliable and High-Standard Technologies for the Defense Industry",
-      "subtitle": "We develop highly secure software and infrastructure solutions targeting the Armed Forces and defense ecosystem, compliant with MIL-STD and IEEE standards."
+      "subtitle": "We develop highly secure software and infrastructure solutions targeting the Armed Forces and defense ecosystem, compliant with MIL-STD and ISO standards."
     },
     "overview": {
       "heading": "Your Reliable Technology Partner in the Defense Industry",
@@ -3906,7 +3902,7 @@
       "kvkkHide": "Hide notice",
       "kvkkRead": "I have read and understood the Privacy Notice.",
       "kvkkText":[
-        "Data Controller: Under the Turkish Personal Data Protection Law No. 6698 (\"KVKK\"), your personal data will be processed by BGTS – Business & Global Technology Solutions (\"BGTS\") (Address: Maslak Mahallesi, Büyükdere Caddesi No:128, 34398 Sarıyer/Istanbul, Türkiye · Phone: 444 3330 · Email: info@bgts.com.tr) as the data controller, within the scope described below.",
+        "Data Controller: Under the Turkish Personal Data Protection Law No. 6698 (\"KVKK\"), your personal data will be processed by BGTS – BilgeAdam Technology & Software (\"BGTS\") (Address: Maslak Mahallesi, Büyükdere Caddesi No:128, 34398 Sarıyer/Istanbul, Türkiye · Phone: 444 3330 · Email: info@bgts.com.tr) as the data controller, within the scope described below.",
         "Personal Data Processed: Identity (name, surname, place and date of birth, gender, marital status, nationality, parents' names), education (university, faculty, department, year, university entry date, preparatory year, GPA, high school), family and income (whether your parents are alive, their occupations and net income, number of working family members, other income, total family income, housing status and rent), sibling details (full name, age, school, occupation and marital status) and contact information (home address, phone, guardian's phone, email). The form does not request special-category personal data (health, religion, ethnic origin, etc.); please do not share such information.",
         "Although family income information is not special-category personal data under Article 6 of the KVKK, it is sensitive; it is therefore accessible only to BGTS's authorised scholarship evaluation team and protected with additional technical and administrative security measures.",
         "Data of Family Members: The form also contains information about third parties such as your mother, father, siblings and guardian. Before sharing this information, you should inform these persons about this Privacy Notice.",
@@ -4059,7 +4055,7 @@
           "heading": "9. Contact",
           "paragraphs": [
             "BGTS Teknoloji ve Yazılım A.Ş.",
-            "Reşitpaşa Mah. Katar Cad. İTÜ Teknokent Arı 3 No:4 B303 Sarıyer / İSTANBUL",
+            "Reşitpaşa Mah. Katar Cad. İTÜ Arı Teknokent No:4 B303 Sarıyer / İSTANBUL",
             "bgtsteknoloji@hs01.kep.tr or kvkk@bgts.com"
           ]
         }
@@ -4187,7 +4183,7 @@
       "sections": [
         {
           "paragraphs": [
-            "As BGTS Teknoloji ve Yazılım A.Ş. (\"BGTS\", Reşitpaşa Mah. Katar Cad. İTÜ Teknokent Arı 3 No:4 B303 Sarıyer / İSTANBUL), we process your personal data in the capacity of data controller, in order to serve our existing and potential customers, in accordance with Law No. 6698 on the Protection of Personal Data and other applicable legislation in force, and within the scope explained below."
+            "As BGTS Teknoloji ve Yazılım A.Ş. (\"BGTS\", Reşitpaşa Mah. Katar Cad. İTÜ Arı Teknokent No:4 B303 Sarıyer / İSTANBUL), we process your personal data in the capacity of data controller, in order to serve our existing and potential customers, in accordance with Law No. 6698 on the Protection of Personal Data and other applicable legislation in force, and within the scope explained below."
           ]
         },
         {
@@ -4266,7 +4262,7 @@
             "Should you wish to exercise these rights, you may submit your request to our company using the BGTS KVK Application Form:"
           ],
           "bullets": [
-            "By sending it together with your identity information to Reşitpaşa Mah. Katar Cad. Teknokent Arı 3 No:4 B303 Sarıyer / İSTANBUL (İ.T.Ü. Ayazağa Campus),",
+            "By sending it together with your identity information to Reşitpaşa Mah. Katar Cad. Arı Teknokent No:4 B303 Sarıyer / İSTANBUL (İ.T.Ü. Ayazağa Campus),",
             "By sending it, using a registered electronic mail (KEP) address and a secure electronic signature or mobile signature, to our registered electronic mail address bgtsteknoloji@hs01.kep.tr or to kvkk@bgts.com."
           ]
         },

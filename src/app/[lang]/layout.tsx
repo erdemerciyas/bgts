@@ -44,19 +44,19 @@ export async function generateMetadata({
   const locale = lang as Locale;
   const isTr = locale === "tr";
 
-  const title = "BGTS - Business & Global Technology Solutions";
+  const title = "BGTS - BilgeAdam Technology & Software";
   const descriptionTr =
-    "Finans, Savunma, Perakende ve Telekom sektörleri için lider teknoloji ortağı. 25 yılı aşkın deneyimle, 1,400+ mühendis ile dijital dönüşüm çözümleri sunuyoruz.";
+    "1997'den bu yana kritik sistemler geliştiren ve yöneten teknoloji ortağınız.";
   const descriptionEn =
-    "Leading technology partner for Finance, Defense, Retail, and Telecom sectors. With 25+ years of experience and 1,400+ engineers, we deliver digital transformation solutions.";
+    "Technology partner building and operating critical systems since 1997.";
   const description = isTr ? descriptionTr : descriptionEn;
   const gscVerification = process.env.NEXT_PUBLIC_GSC_VERIFICATION?.trim();
 
   return {
     metadataBase: new URL(SITE_URL),
     title: {
-      template: "%s | BGTS",
-      default: "BGTS - Business & Global Technology Solutions",
+      template: "%s",
+      default: "BGTS - BilgeAdam Technology & Software",
     },
     description,
     keywords: isTr
@@ -78,7 +78,7 @@ export async function generateMetadata({
           url: "/BGTS_logo.png",
           width: 1200,
           height: 630,
-          alt: "BGTS - Business & Global Technology Solutions",
+          alt: "BGTS - BilgeAdam Technology & Software",
         },
       ],
     },

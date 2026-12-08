@@ -11,7 +11,7 @@ export const getHomeContent = (dict?: any) => {
             // "badge" is static or can be moved to dictionary later if needed
             badge: "Hizmetlerimiz",
             heading: sDict.heading || "Kurumsal Ölçekte\nGüvenilir Teknoloji Ortağınız",
-            description: sDict.description || "30+ yıllık deneyimimiz ve 1000+ proje tecrübemizle, operasyonlarınızı güvenle büyütüyoruz.",
+            description: sDict.description || "30+ yıllık deneyimimiz ve 1.500+ proje tecrübemizle, operasyonlarınızı güvenle büyütüyoruz.",
             stats: sDict.stats || [
                 { val: "30+", label: "Yıllık Deneyim" },
                 { val: "1.400+", label: "Mühendis" },
@@ -36,7 +36,7 @@ export const getHomeContent = (dict?: any) => {
                     title: sDict.sections?.[1]?.title || "DevOps & Cloud",
                     description: sDict.sections?.[1]?.description || "Otomatik dağıtım süreçleri (CI/CD) ve bulut modernizasyonu ile yazılım teslimat hızınızı ve kalitenizi artırarak operasyonel verimlilik sağlıyoruz.",
                     features: sDict.sections?.[1]?.features || ["Kubernetes & Konteyner", "Cloud-Native Dönüşüm"],
-                    ctaLink: "/services/managed-services",
+                    ctaLink: "/services/devops-cloud",
                     ctaText: sDict.sections?.[1]?.ctaText || "Çözümleri Keşfedin",
                     image: "/images/home/devops-cozumleri.jpg",
                     theme: "corporate" // corporate-dark
@@ -44,7 +44,7 @@ export const getHomeContent = (dict?: any) => {
                 {
                     id: "managed-services",
                     title: sDict.sections?.[2]?.title || "Yönetilen Hizmetler",
-                    description: sDict.sections?.[2]?.description || "İşletmenizin uzun vadeli hedeflerine ulaşmasına yardımcı olmak, sürdürülebilir büyüme ve rekabet avantajı sağlamak için özelleştirilmiş stratejik planlar oluşturuyor ve uyguluyoruz.",
+                    description: sDict.sections?.[2]?.description || "BT altyapınızı ve uygulamalarınızı 7/24 izliyor, yönetiyor ve AIOps destekli otomasyonla kesintileri azaltıyoruz.",
                     features: sDict.sections?.[2]?.features || ["7/24 İzleme & Destek", "AIOps & Otomasyon"],
                     ctaLink: "/services/managed-services",
                     ctaText: sDict.sections?.[2]?.ctaText || "Çözümleri Keşfedin",

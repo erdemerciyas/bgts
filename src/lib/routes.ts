@@ -18,6 +18,10 @@ export const ROUTE_MAP: Record<string, { tr: string; eng: string }> = {
     tr: '/hizmetler/veri-merkezi-platform-ve-uygulama-yonetimi',
     eng: '/services/managed-services',
   },
+  '/services/devops-cloud': {
+    tr: '/hizmetler/devops-cloud',
+    eng: '/services/devops-cloud',
+  },
   '/services/managed-desktop-services': {
     tr: '/hizmetler/yonetilen-masaustu-hizmetleri',
     eng: '/services/managed-services',
@@ -90,7 +94,7 @@ export const TR_LEGACY_REDIRECTS: Record<string, string> = {
   '/services/software-engineering': '/hizmetler/yazilim-muhendisligi',
   '/services/software-development': '/hizmetler/yazilim-muhendisligi',
   '/services/managed-services': '/hizmetler/veri-merkezi-platform-ve-uygulama-yonetimi',
-  '/services/devops': '/hizmetler/veri-merkezi-platform-ve-uygulama-yonetimi',
+  '/services/devops': '/hizmetler/devops-cloud',
   '/hizmetler/servis-dayanikliligi-muhendisligi':
     '/hizmetler/veri-merkezi-platform-ve-uygulama-yonetimi',
   '/services/data-ai': '/hizmetler/data-ai',

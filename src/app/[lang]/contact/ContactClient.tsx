@@ -278,7 +278,7 @@ export default function ContactClient({ dict: d, lang }: { dict: ContactDict; la
                                                 <span className="text-xs text-slate-500 leading-relaxed">
                                                     {d.form.consent.split(d.form.consentBold).map((part, i, arr) =>
                                                         i < arr.length - 1
-                                                            ? <span key={i}>{part}<span className="font-semibold text-slate-700">{d.form.consentBold}</span></span>
+                                                            ? <span key={i}>{part}<Link href={localizedHref(lang as Locale, '/legal/privacy-notice')} className="font-semibold text-slate-700 underline">{d.form.consentBold}</Link></span>
                                                             : <span key={i}>{part}</span>
                                                     )}
                                                     {" "}<span className="text-red-500">*</span>

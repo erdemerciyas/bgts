@@ -102,7 +102,7 @@ const SLIDES: Slide[] = [
         id: 1,
         image: "/images/headers/yazilim-gelistirme-ve-inovasyon.jpg",
         title: "Kritik Sistemler için Güçlü Teknoloji Çözümleri",
-        subtitle: "BGTS, 1400+ mühendis gücüyle finans, telekom ve büyük ölçekli kurumlar için yazılım geliştirme, yönetilen hizmetler ve SRE çözümleri sunar.",
+        subtitle: "BGTS; finans, savunma, perakende ve telekom kurumları için 1.400+ mühendisle yazılım geliştirme, DevOps & Cloud ve yönetilen hizmetler sunar.",
         ctaText: "Hizmetlerimizi Keşfedin",
         ctaLink: "/services/software-development",
         ctaText2: "Uzmanlarımızla Görüşün",

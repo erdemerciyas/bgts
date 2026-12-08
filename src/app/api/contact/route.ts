@@ -32,7 +32,7 @@ export async function POST(req: Request) {
       <p><strong>E-posta:</strong> ${escapeHtml(email)}</p>
       <p><strong>Şirket:</strong> ${escapeHtml(company || "-")}</p>
       <p><strong>Telefon:</strong> ${escapeHtml(phone || "-")}</p>
-      <p><strong>KVKK Onayı:</strong> ${consent ? "Evet" : "Hayır"}</p>
+      <p><strong>Aydınlatma Metni Okundu:</strong> ${consent ? "Evet" : "Hayır"}</p>
       <hr />
       <h3>Mesaj:</h3>
       <p>${escapeHtml(message).replace(/\n/g, "<br>")}</p>
