@@ -133,7 +133,7 @@ export default function InfographicsClient({ dict: d }: { dict: InfographicsDict
                                     </div>
                                     <div className="h-12 w-px bg-slate-200" />
                                     <div>
-                                        <div className="text-5xl font-black text-indigo-600">1400+</div>
+                                        <div className="text-5xl font-black text-indigo-600">1.400+</div>
                                         <div className="text-slate-500 font-medium mt-1">{d.team.engineers}</div>
                                     </div>
                                 </div>

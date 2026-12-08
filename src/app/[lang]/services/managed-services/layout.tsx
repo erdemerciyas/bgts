@@ -13,7 +13,7 @@ export async function generateMetadata({
   const locale = lang as Locale;
   const isTr = locale === "tr";
 
-  const title = isTr ? "Yönetilen Hizmetler (MSP) | BGTS" : "Managed Services (MSP) | BGTS";
+  const title = isTr ? "Yönetilen Hizmetler | BGTS" : "Managed Services | BGTS";
   const description = isTr
     ? "BGTS, sunucu yönetimi, 7/24 NOC operasyonu, ITSM süreçleri ve AIOps destekli altyapı izleme ile kapsamlı yönetilen hizmetler sunar."
     : "BGTS delivers comprehensive managed services with server management, 24/7 NOC operations, ITSM processes, and AIOps-driven infrastructure monitoring.";

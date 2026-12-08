@@ -80,7 +80,7 @@ export function buildConfirmationEmail(d: ScholarshipData, reference: string, se
   <tr><td style="background:${NAVY};padding:24px 32px">
     <div style="font:400 12px/1.6 ${FONT};color:#b6c3d6">Bu e-posta, ${escapeHtml(SITE_URL.replace(/^https?:\/\//, ""))} üzerindeki burs başvuru formunu doldurmanız üzerine otomatik olarak gönderilmiştir. Kişisel verileriniz 6698 sayılı KVKK kapsamında, Aydınlatma Metni'nde belirtilen amaçlarla işlenmektedir. Sorularınız için info@bgts.com.tr adresine yazabilirsiniz.</div>
     <div style="margin-top:14px;padding-top:14px;border-top:1px solid #1e3354;font:400 11px/1.6 ${FONT};color:#8093ad">
-      BGTS – Business &amp; Global Technology Solutions · Maslak Mah. Büyükdere Cad. No:128, 34398 Sarıyer/İstanbul
+      BGTS – BilgeAdam Technology &amp; Software · Maslak Mah. Büyükdere Cad. No:128, 34398 Sarıyer/İstanbul
     </div>
   </td></tr>
 

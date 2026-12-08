@@ -30,7 +30,7 @@ export default function RetailTelecomPage() {
 
                 <Hero
                     title="Müşteri Deneyimini Yeniden Tanımlayın"
-                    subtitle="Omnichannel perakende ve yüksek hızlı telekom çözümleri ile milyonlarca müşteriye kusursuz, kesintisiz ve kişiselleştirilmiş hizmet sunun."
+                    subtitle="Omnichannel perakende ve yüksek hızlı telekom çözümleri ile milyonlarca müşteriye kesintileri en aza indiren ve kişiselleştirilmiş hizmet sunun."
 
                     className="bg-slate-900"
                     backgroundImage="/images/headers/perakende-ve-telekom-cozumleri.jpg"
@@ -76,7 +76,7 @@ export default function RetailTelecomPage() {
                                     </div>
                                 </div>
                                 <Text variant="small" className="font-medium text-slate-600">
-                                    <span className="text-action-blue font-bold">+500K</span> Memnun Müşteri Etkileşimi
+                                    <span className="text-action-blue font-bold">Omnichannel</span> müşteri deneyimi
                                 </Text>
                             </div>
                         </div>
@@ -94,11 +94,11 @@ export default function RetailTelecomPage() {
                             <div className="absolute bottom-12 left-12 md:bottom-20 md:left-20 text-white max-w-sm z-20">
                                 <div className="flex items-center gap-2 mb-3 bg-action-blue/90 backdrop-blur-md px-4 py-1.5 rounded-full w-fit shadow-lg">
                                     <BarChart3 className="w-4 h-4" />
-                                    <span className="text-xs font-bold uppercase tracking-wider">Başarı Metriği</span>
+                                    <span className="text-xs font-bold uppercase tracking-wider">Çözüm Odağı</span>
                                 </div>
-                                <Text className="text-5xl font-bold font-heading mb-2 text-white drop-shadow-md">+%45</Text>
+                                <Text className="text-5xl font-bold font-heading mb-2 text-white drop-shadow-md">Omnichannel</Text>
                                 <Text variant="small" className="opacity-95 text-slate-100 font-medium drop-shadow-sm leading-relaxed">
-                                    Omnichannel entegrasyonu sonrası online satış artışı ve müşteri bağlılığı.
+                                    Omnichannel entegrasyonuyla müşteri bağlılığını ve online satış süreçlerini güçlendiriyoruz.
                                 </Text>
                             </div>
                         </div>
@@ -161,7 +161,7 @@ export default function RetailTelecomPage() {
                             desc: "Yüksek çalışan sirkülasyonunu azaltmak için Performans Değerlendirme, Eğitim, İşe Alım ve Özlük süreçlerini dijitalleştiriyor; çalışan aidiyetini artırıyoruz."
                         },
                         {
-                            title: "Yönetilen Hizmetler (MSP)",
+                            title: "Yönetilen Hizmetler",
                             desc: "NOC modeli ile servis ağacı bazlı izleme (Zabbix), SCCM ile yama ve ajan yönetimi, envanter ve lisans takibi."
                         },
                         {

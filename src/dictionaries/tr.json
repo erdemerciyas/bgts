@@ -15,7 +15,7 @@
       "slides": [
         {
           "title": "Kritik Sistemler için Güçlü Teknoloji Çözümleri",
-          "subtitle": "BGTS, 1400+ mühendis gücüyle finans, telekom ve büyük ölçekli kurumlar için yazılım geliştirme, yönetilen hizmetler ve SRE çözümleri sunar.",
+          "subtitle": "BGTS; finans, savunma, perakende ve telekom kurumları için 1.400+ mühendisle yazılım geliştirme, DevOps & Cloud ve yönetilen hizmetler sunar.",
           "ctaText": "Hizmetlerimizi Keşfedin",
           "ctaText2": "Uzmanlarımızla Görüşün"
         },
@@ -48,7 +48,7 @@
     },
     "servicesSummary": {
       "heading": "Kurumsal Ölçekte\nGüvenilir Teknoloji Ortağınız",
-      "description": "30+ yıllık deneyimimiz ve 1000+ proje tecrübemizle, operasyonlarınızı güvenle büyütüyoruz.",
+      "description": "30+ yıllık deneyimimiz ve 1.500+ proje tecrübemizle, operasyonlarınızı güvenle büyütüyoruz.",
       "stats": [
         { "val": "30+", "label": "Yıllık Deneyim" },
         { "val": "1.400+", "label": "Mühendis" },
@@ -77,7 +77,7 @@
         },
         {
           "title": "Yönetilen Hizmetler",
-          "description": "İşletmenizin uzun vadeli hedeflerine ulaşmasına yardımcı olmak, sürdürülebilir büyüme ve rekabet avantajı sağlamak için özelleştirilmiş stratejik planlar oluşturuyor ve uyguluyoruz.",
+          "description": "BT altyapınızı ve uygulamalarınızı 7/24 izliyor, yönetiyor ve AIOps destekli otomasyonla kesintileri azaltıyoruz.",
           "features": [
             "7/24 İzleme & Destek",
             "AIOps & Otomasyon"
@@ -145,7 +145,7 @@
     },
     "links": {
       "managedServices": "Yönetilen Hizmetler",
-      "devops": "DevOps & SRE",
+      "devops": "DevOps & Cloud",
       "softwareDev": "Yazılım Geliştirme",
       "banking": "Bankacılık & Finans",
       "defense": "Savunma Sanayi",
@@ -256,8 +256,8 @@
         },
         {
           "number": "04",
-          "title": "Mükemmelliyetçilik",
-          "desc": "Her yaptığımız işte en yüksek standartları hedefleriz. Mükemmelliyetçiliği bir çalışma biçimi olarak benimseyerek, yetkinliklerimizi sürekli geliştirir, sonuçlara odaklanır, özenle ve sabırla çalışırız."
+          "title": "Mükemmeliyetçilik",
+          "desc": "Her yaptığımız işte en yüksek standartları hedefleriz. Mükemmeliyetçiliği bir çalışma biçimi olarak benimseyerek, yetkinliklerimizi sürekli geliştirir, sonuçlara odaklanır, özenle ve sabırla çalışırız."
         },
         {
           "number": "05",
@@ -632,11 +632,6 @@
                 "sub": "BilgeAdam ekosistemi"
               },
               {
-                "value": "%90+",
-                "label": "İlk Katmanda Çözüm",
-                "sub": "FLR — veri merkezi olayları"
-              },
-              {
                 "value": "%85+",
                 "label": "İlk Gün Çözüm",
                 "sub": "Same-day resolution"
@@ -660,7 +655,7 @@
             "layers": [
               {
                 "title": "İzleme & Müdahale",
-                "description": "L0 Monitoring & Observability — Servis bazlı izleme, AIOps alarm korelasyonu, %62 alarm optimizasyonu. L1 İlk Katman Çözüm — 210 kişi, 7/24, %90+ FLR, %85+ ilk gün çözüm, <%1.3 re-bound. L2–L3 Eskalasyon — 55 üretici yetkinliği, kök sebep analizi, majör olay yönetimi."
+                "description": "L0 Monitoring & Observability — Servis bazlı izleme, AIOps alarm korelasyonu ve alarm optimizasyonu. L1 İlk Katman Çözüm — 210 kişi, 7/24 ilk katman destek. L2–L3 Eskalasyon — 55 üretici yetkinliği, kök sebep analizi, majör olay yönetimi."
               },
               {
                 "title": "Geliştirme & Katma Değer",
@@ -1398,7 +1393,7 @@
     "hero": {
       "title": "Projenizi birlikte",
       "highlight": "hayata geçirelim.",
-      "subtitle": "30+ yıllık deneyimimizle ihtiyaçlarınıza en uygun teknoloji çözümünü bulmak için burdayız."
+      "subtitle": "30+ yıllık deneyimimizle ihtiyaçlarınıza en uygun teknoloji çözümünü bulmak için buradayız."
     },
     "methods": [
       {
@@ -1423,8 +1418,8 @@
     "offices": [
       {
         "city": "İstanbul",
-        "title": "Genel Mürdürlük",
-        "address": "İTÜ ARİ Teknokent, Sarıyer",
+        "title": "Genel Müdürlük",
+        "address": "İTÜ Arı Teknokent, Sarıyer",
         "mapUrl": "https://maps.google.com/?q=ITU+ARI+Teknokent",
         "image": "/images/contact/itu-ari3.jpg"
       },
@@ -1449,8 +1444,8 @@
       "phonePlaceholder": "+90 212 XXX XX XX",
       "message": "Mesajınız",
       "messagePlaceholder": "Mesajınızı buraya yazın...",
-      "consent": "Kişisel verilerimin 6698 sayılı KVKK kapsamında işlenmesini kabul ediyorum.",
-      "consentBold": "6698 sayılı KVKK",
+      "consent": "Kişisel verilerimin işlenmesine ilişkin Aydınlatma Metni'ni okudum.",
+      "consentBold": "Aydınlatma Metni",
       "submit": "Mesaj Gönder",
       "submitting": "Gönderiliyor..."
     },
@@ -1472,7 +1467,7 @@
       "officesHeading": "Ofislerimiz",
       "whyHeading": "Neden BGTS?",
       "whyItems": [
-        "1400+ mühendisle kurumsal ölçekli çözümler",
+        "1.400+ mühendisle kurumsal ölçekli çözümler",
         "Finans, telekom ve savunma sektörlerinde derin uzmanlık",
         "Atlassian, Qlik, ServiceNow ortaklıkları",
         "7/24 yönetilen hizmetler ve SRE desteği"
@@ -1535,7 +1530,7 @@
       "etrading": "E-Trading & Market Data",
       "telecom": "Telekom & Dijital İletişim",
       "fraud": "Fraud & Risk & AI Doğrulama",
-      "msp": "Yönetilen Hizmetler (MSP)",
+      "msp": "Yönetilen Hizmetler",
       "dataCenter": "Veri Merkezi Yönetimi",
       "monitoring": "7/24 İzleme & NOC",
       "endUser": "Son Kullanıcı ve Cihaz Yönetimi"
@@ -1602,10 +1597,6 @@
         {
           "val": "550+",
           "label": "Uzman Çalışan"
-        },
-        {
-          "val": "8/10",
-          "label": "Lider Banka"
         }
       ]
     },
@@ -1663,7 +1654,7 @@
     },
     "core": {
       "title": "Temel Bankacılık",
-      "desc": "Bankacılığın omurgasını oluşturan sistemlerde, teminattan krediye, nakit yönetiminden yasal takibe kadar kritik, yüksek işlemli, ve hatasız çözüm portföyü.",
+      "desc": "Bankacılığın omurgasını oluşturan sistemlerde, teminattan krediye, nakit yönetiminden yasal takibe kadar kritik, yüksek işlem hacimli ve yüksek doğruluk gerektiren çözüm portföyü.",
       "items": [
         {
           "title": "Teminat Yönetimi Projesi",
@@ -1713,7 +1704,7 @@
     },
     "payments": {
       "title": "Ödeme Sistemleri",
-      "desc": "Kartlı ödemelerden dijital cüzdanlara, POS yönetiminden takas sistemlerine kadar güvenli ve regülasyonlara %100 uyumlu altyapılar.",
+      "desc": "Kartlı ödemelerden dijital cüzdanlara, POS yönetiminden takas sistemlerine kadar güvenli ve regülasyonlara yüksek uyumlulukla çalışan altyapılar.",
       "items": [
         {
           "title": "Kart Ürünleri",
@@ -1792,11 +1783,11 @@
   "defense": {
     "hero": {
       "title": "Savunma Sanayi için Güvenilir ve Yüksek Standartlı Teknolojiler",
-      "subtitle": "TSK ve savunma ekosistemine yönelik, MIL-STD ve IEEE standartlarına uygun, yüksek güvenlikli yazılım ve altyapı çözümleri geliştiriyoruz."
+      "subtitle": "Savunma ekosistemine yönelik, MIL-STD ve ISO standartlarına uygun, yüksek güvenlikli yazılım ve altyapı çözümleri geliştiriyoruz."
     },
     "overview": {
       "heading": "Savunma Sanayinde Güvenilir Teknoloji Ortağınız",
-      "p1": "Savunma sanayi projelerinde öncelikli hedefimiz, güvenilir, yüksek performanslı ve güvenli yazılım çözümleri sunmaktır. Kritik görev yazılımlarının sahada doğru, hızlı ve hatasız çalışmasını sağlamak için gömülü yazılımlardan web ve bulut tabanlı sistemlere kadar tüm geliştirme süreçlerini bütüncül şekilde yönetiyoruz.",
+      "p1": "Savunma sanayi projelerinde öncelikli hedefimiz, güvenilir, yüksek performanslı ve güvenli yazılım çözümleri sunmaktır. Kritik görev yazılımlarının sahada doğru, hızlı ve hata riskini en aza indirerek çalışmasını sağlamak için gömülü yazılımlardan web ve bulut tabanlı sistemlere kadar tüm geliştirme süreçlerini bütüncül şekilde yönetiyoruz.",
       "p2": "Yazılım geliştirme ve tasarım faaliyetlerinde 15288, 12207, 42010 ve 42020 standartlarına uygun süreçleri işletiyoruz. Gereksinim analizinden mimari tasarım, geliştirme ve doğrulama süreçlerine kadar her adımda izlenebilirlik sağlıyoruz.",
       "cert1": "20000 BT Hizmet Yönetimi",
       "cert2": "27001 Bilgi Güvenliği"
@@ -1856,7 +1847,7 @@
       },
       {
         "title": "Test ve Doğrulama Hizmetleri",
-        "description": "Sistem ve yazılımların gereksinimlere uygunluğunu askeri ve endüstriyel standartlar çerçevesinde garanti altına alıyoruz.",
+        "description": "Sistem ve yazılımların gereksinimlere uygunluğunu askeri ve endüstriyel standartlar çerçevesinde güvence altına almayı hedefliyoruz.",
         "items": [
           {
             "title": "İşlev ve Sistem Testleri",
@@ -2122,7 +2113,7 @@
       "desc": "Her ay büyüyen ekibimiz ve çalışan memnuniyeti odaklı yaklaşımımızla sektördeki en iyi yetenekleri bünyemize katıyoruz.",
       "items": [
         {
-          "value": "1000+",
+          "value": "1.000+",
           "title": "Aylık Mülakat",
           "desc": "Her ay 1000'den fazla adayla mülakat gerçekleştiriyoruz."
         },
@@ -2166,7 +2157,7 @@
         "outOfIstanbulDesc": "68 Farklı İl (Remote)",
         "abroad": "Yurtdışı Çalışan",
         "abroadDesc": "Dünyanın 4 Farklı Noktası",
-        "projectDesc": "İnsan ve Teknoloji odağında <span className=\"font-bold text-slate-900\">1000+ IT projesi</span> gerçekleştirdik."
+        "projectDesc": "İnsan ve Teknoloji odağında <span className=\"font-bold text-slate-900\">1.000+ IT projesi</span> gerçekleştirdik."
       }
     }
   },
@@ -3937,7 +3928,7 @@
       "kvkkHide": "Metni gizle",
       "kvkkRead": "Aydınlatma Metni'ni okudum ve anladım.",
       "kvkkText": [
-        "BGTS Teknoloji ve Yazılım A.Ş. – Business & Global Technology Solutions (\"BGTS\") (Adres: Reşitpaşa Mah. Katar Cad. İTÜ ARI Teknokent Arı 3 Binası Blok No: 4 İç Kapı No: B303 Sarıyer / İstanbul · Telefon: 444 3330 · E-posta: info@bgts.com.tr) olarak, burs başvurularınızda verilerinizi veri sorumlusu sıfatıyla 6698 sayılı Kişisel Verilerin Korunması Kanunu ve İş Mevzuatı başta olmak üzere, yürürlükte bulunan ilgili mevzuat hükümlerine uygun olarak ve aşağıda açıklanan kapsamda işliyoruz.",
+        "BGTS Teknoloji ve Yazılım A.Ş. – BilgeAdam Technology & Software (\"BGTS\") (Adres: Reşitpaşa Mah. Katar Cad. İTÜ Arı Teknokent Blok No: 4 İç Kapı No: B303 Sarıyer / İstanbul · Telefon: 444 3330 · E-posta: info@bgts.com.tr) olarak, burs başvurularınızda verilerinizi veri sorumlusu sıfatıyla 6698 sayılı Kişisel Verilerin Korunması Kanunu ve İş Mevzuatı başta olmak üzere, yürürlükte bulunan ilgili mevzuat hükümlerine uygun olarak ve aşağıda açıklanan kapsamda işliyoruz.",
         "1. Hangi Kişisel Verilerinizi Topluyoruz ve İşliyoruz?",
         "Kimlik (ad, soyad, doğum yeri ve tarihi, cinsiyet, medeni hal, uyruk, anne ve baba adı), eğitim (üniversite, fakülte, bölüm, sınıf, üniversiteye giriş tarihi, hazırlık durumu, not ortalaması, mezun olunan lise), aile ve gelir (ebeveynlerin hayatta olup olmadığı, meslekleri ve net gelirleri, ailede çalışan kişi sayısı, diğer gelirler, toplam aile geliri, konut durumu ve kira tutarı), kardeş bilgileri (ad soyad, yaş, okul, iş ve medeni durum) ile iletişim (ev adresi, telefon, veli telefonu, e-posta)",
         "2. Kişisel Verilerinizi Hangi Amaçla ve Hukuki Sebeple İşliyoruz?",
@@ -3962,7 +3953,7 @@
         "· İşlenen verilerin münhasıran otomatik sistemler vasıtasıyla analiz edilmesi suretiyle aleyhinize bir sonucun ortaya çıkması durumunda buna itiraz etme,",
         "· Kişisel verilerinizin kanuna aykırı olarak işlenmesi sebebiyle zarara uğramanız hâlinde zararın giderilmesini talep etme.",
         "Söz konusu haklarınızı kullanmak istediğiniz hallerde, başvurularınızı, BGTS KVK Başvuru Formu ile,",
-        "· Kimlik fotokopisi ile Reşitpaşa Mah. Katar Cad. Teknokent Arı 3 No:4 B3 Sarıyer/İSTANBUL (İ.T.Ü. Ayazağa Kampüsü) adresine göndererek,",
+        "· Kimlik fotokopisi ile Reşitpaşa Mah. Katar Cad. Arı Teknokent No:4 B3 Sarıyer/İSTANBUL (İ.T.Ü. Ayazağa Kampüsü) adresine göndererek,",
         "· Kayıtlı elektronik posta (KEP) adresi ve güvenli elektronik imza ya da mobil imza kullanmak suretiyle [bgtsteknoloji@hs01.kep.tr] kayıtlı elektronik posta adresimize göndererek,",
         "BGTS’ye iletebilirsiniz. Talebinizin niteliğine göre en kısa sürede ve en geç otuz gün içinde başvurularınız sonuçlandırılacaktır.",
         "Aydınlatma Metninde Gerçekleşecek Değişiklikler",
@@ -4110,7 +4101,7 @@
           "heading": "9. İletişim",
           "paragraphs": [
             "BGTS Teknoloji ve Yazılım A.Ş.",
-            "Reşitpaşa Mah. Katar Cad. İTÜ Teknokent Arı 3 No:4 B303 Sarıyer / İSTANBUL",
+            "Reşitpaşa Mah. Katar Cad. İTÜ Arı Teknokent No:4 B303 Sarıyer / İSTANBUL",
             "bgtsteknoloji@hs01.kep.tr veya kvkk@bgts.com"
           ]
         }
@@ -4238,7 +4229,7 @@
       "sections": [
         {
           "paragraphs": [
-            "BGTS Teknoloji ve Yazılım A.Ş. (\"BGTS\", Reşitpaşa Mah. Katar Cad. İTÜ Teknokent Arı 3 No:4 B303 Sarıyer / İSTANBUL) olarak, hizmet verdiğimiz veya potansiyel olarak hizmet verebileceğimiz müşterilerimize hizmet verilebilmesi için kişisel verilerinizi veri sorumlusu sıfatıyla 6698 sayılı Kişisel Verilerin Korunması Kanunu başta olmak üzere, yürürlükte bulunan ilgili mevzuat hükümlerine uygun olarak ve aşağıda açıklanan kapsamda işliyoruz."
+            "BGTS Teknoloji ve Yazılım A.Ş. (\"BGTS\", Reşitpaşa Mah. Katar Cad. İTÜ Arı Teknokent No:4 B303 Sarıyer / İSTANBUL) olarak, hizmet verdiğimiz veya potansiyel olarak hizmet verebileceğimiz müşterilerimize hizmet verilebilmesi için kişisel verilerinizi veri sorumlusu sıfatıyla 6698 sayılı Kişisel Verilerin Korunması Kanunu başta olmak üzere, yürürlükte bulunan ilgili mevzuat hükümlerine uygun olarak ve aşağıda açıklanan kapsamda işliyoruz."
           ]
         },
         {
@@ -4317,7 +4308,7 @@
             "Söz konusu haklarınızı kullanmak istediğiniz hâllerde, başvurularınızı BGTS KVK Başvuru Formu ile:"
           ],
           "bullets": [
-            "Kimlik bilgileri ile Reşitpaşa Mah. Katar Cad. Teknokent Arı 3 No:4 B303 Sarıyer / İSTANBUL (İ.T.Ü. Ayazağa Kampüsü) adresine göndererek,",
+            "Kimlik bilgileri ile Reşitpaşa Mah. Katar Cad. Arı Teknokent No:4 B303 Sarıyer / İSTANBUL (İ.T.Ü. Ayazağa Kampüsü) adresine göndererek,",
             "Kayıtlı elektronik posta (KEP) adresi ve güvenli elektronik imza ya da mobil imza kullanmak suretiyle bgtsteknoloji@hs01.kep.tr kayıtlı elektronik posta veya kvkk@bgts.com adresimize göndererek şirketimize iletebilirsiniz."
           ]
         },

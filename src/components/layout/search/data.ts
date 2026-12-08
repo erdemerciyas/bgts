@@ -72,18 +72,18 @@ export const SEARCH_ITEMS: SearchItem[] = [
         tags: ["kodlama", "app", "web", "mobile", "uygulama", "yazılım", "modernizasyon", "büyük veri", "big data", "yapay zeka", "ai", "software", "development", "coding", "application", "java", ".net", "frontend", "backend", "mikroservis", "microservice", "api"]
     },
     {
-        title: "Yönetilen Hizmetler (MSP)",
+        title: "Yönetilen Hizmetler",
         description: "Veri merkezi yönetimi, 7/24 izleme, ITSM, SRE ve DevOps as a Service.",
-        titleEn: "Managed Services (MSP)",
+        titleEn: "Managed Services",
         descriptionEn: "Data center management, 24/7 monitoring, ITSM, SRE and DevOps as a Service.",
         href: "/services/managed-services",
         category: "Hizmet",
         tags: ["support", "destek", "bakım", "monitoring", "hosting", "cloud", "sunucu", "managed", "msp", "veri merkezi", "data center", "itsm", "7/24", "izleme", "yönetilen"]
     },
     {
-        title: "DevOps & SRE",
+        title: "DevOps & Cloud",
         description: "CI/CD süreçleri, otomasyon ve bulut mühendisliği hizmetleri.",
-        titleEn: "DevOps & SRE",
+        titleEn: "DevOps & Cloud",
         descriptionEn: "CI/CD pipelines, automation and cloud engineering services.",
         href: "/services/managed-services",
         category: "Hizmet",
@@ -102,9 +102,9 @@ export const SEARCH_ITEMS: SearchItem[] = [
     },
     {
         title: "Savunma Sanayi",
-        description: "MIL-STD ve IEEE standartlarına uygun görev kritik sistemler.",
+        description: "MIL-STD ve ISO standartlarına uygun görev kritik sistemler.",
         titleEn: "Defense Industry",
-        descriptionEn: "Mission-critical systems compliant with MIL-STD and IEEE standards.",
+        descriptionEn: "Mission-critical systems compliant with MIL-STD and ISO standards.",
         href: "/industries/defense",
         category: "Sektör",
         tags: ["askeri", "güvenlik", "defence", "savunma", "havacılık", "simülasyon", "defense", "military", "security", "aviation", "simulation", "mil-std"]

@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
   const basePath = getBasePath()
 
   return {
-    name: "BGTS - Business & Global Technology Solutions",
+    name: "BGTS - BilgeAdam Technology & Software",
     short_name: "BGTS",
     description:
       "Finans, Savunma, Perakende ve Telekom sektörleri için lider teknoloji ortağı.",

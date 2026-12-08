@@ -40,9 +40,9 @@ export default function Footer({
                         <div className="space-y-4">
                             <h4 className="font-bold text-white mb-4">{dict.columns.services}</h4>
                             <ul className="space-y-2 text-white/50 text-sm">
-                                <li><Link href={href('/services/managed-services')} className="hover:text-corporate-accent transition-colors">{dict.links.managedServices}</Link></li>
-                                <li><Link href={href('/services/managed-services')} className="hover:text-corporate-accent transition-colors">{dict.links.devops}</Link></li>
                                 <li><Link href={href('/services/software-development')} className="hover:text-corporate-accent transition-colors">{dict.links.softwareDev}</Link></li>
+                                <li><Link href={href('/services/devops-cloud')} className="hover:text-corporate-accent transition-colors">{dict.links.devops}</Link></li>
+                                <li><Link href={href('/services/managed-services')} className="hover:text-corporate-accent transition-colors">{dict.links.managedServices}</Link></li>
                             </ul>
                         </div>
 
@@ -71,7 +71,7 @@ export default function Footer({
                             <ul className="space-y-4 text-white/50 text-sm">
                                 <li className="flex gap-3">
                                     <MapPin className="w-5 h-5 text-corporate-accent shrink-0" />
-                                    <span>İstanbul / İTÜ Arı 3 Teknokent</span>
+                                    <span>İstanbul / İTÜ Arı Teknokent</span>
                                 </li>
                                 <li className="flex gap-3">
                                     <MapPin className="w-5 h-5 text-corporate-accent shrink-0" />

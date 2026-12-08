@@ -2,15 +2,15 @@ import type { Locale } from '@/i18n-config'
 import { SITE_URL } from '@/lib/seo'
 
 const ORG_DESCRIPTION: Record<Locale, string> = {
-  tr: 'Finans, Savunma, Perakende ve Telekom sektörleri için lider teknoloji ortağı. 25 yılı aşkın deneyimle, 1,400+ mühendis ile dijital dönüşüm çözümleri sunuyoruz.',
-  eng: 'Leading technology partner for Finance, Defense, Retail, and Telecom sectors. With 25+ years of experience and 1,400+ engineers, we deliver digital transformation solutions.',
+  tr: '1997\'den bu yana kritik sistemler geliştiren ve yöneten teknoloji ortağınız.',
+  eng: 'Technology partner building and operating critical systems since 1997.',
 }
 
 export function OrganizationStructuredData({ locale }: { locale: Locale }) {
   const structuredData = {
     '@context': 'https://schema.org',
     '@type': 'Organization',
-    name: 'BGTS - Business & Global Technology Solutions',
+    name: 'BGTS - BilgeAdam Technology & Software',
     url: SITE_URL,
     logo: `${SITE_URL}/icon.png`,
     description: ORG_DESCRIPTION[locale],
@@ -48,7 +48,7 @@ export function WebSiteStructuredData({ locale }: { locale: Locale }) {
   const structuredData = {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
-    name: 'BGTS - Business & Global Technology Solutions',
+    name: 'BGTS - BilgeAdam Technology & Software',
     url: SITE_URL,
     description: ORG_DESCRIPTION[locale],
     inLanguage: ['tr', 'en'],
@@ -137,7 +137,7 @@ export function ServiceStructuredData({ name, description, url }: ServiceSchemaP
     url: `${SITE_URL}${url}`,
     provider: {
       '@type': 'Organization',
-      name: 'BGTS - Business & Global Technology Solutions',
+      name: 'BGTS - BilgeAdam Technology & Software',
       url: SITE_URL,
     },
     areaServed: {
@@ -158,8 +158,8 @@ export function LocalBusinessStructuredData() {
   const structuredData = {
     '@context': 'https://schema.org',
     '@type': 'LocalBusiness',
-    name: 'BGTS - Business & Global Technology Solutions',
-    description: 'Finans, Savunma, Perakende ve Telekom sektörleri için lider teknoloji ortağı. 25 yılı aşkın deneyimle, 1,400+ mühendis ile dijital dönüşüm çözümleri sunuyoruz.',
+    name: 'BGTS - BilgeAdam Technology & Software',
+    description: '1997\'den bu yana kritik sistemler geliştiren ve yöneten teknoloji ortağınız.',
     url: SITE_URL,
     telephone: '+90 444 3330',
     email: 'info@bgts.com.tr',
@@ -237,7 +237,7 @@ export function ArticleStructuredData({ title, author, date, excerpt, coverImage
     url: `${SITE_URL}${url}`,
     publisher: {
       '@type': 'Organization',
-      name: 'BGTS - Business & Global Technology Solutions',
+      name: 'BGTS - BilgeAdam Technology & Software',
       url: SITE_URL,
       logo: {
         '@type': 'ImageObject',
