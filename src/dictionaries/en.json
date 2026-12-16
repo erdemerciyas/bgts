@@ -3593,6 +3593,23 @@
       "boxDesc": "Sharing technical knowledge increases corporate memory and supports the culture of joint problem solving."
     }
   },
+  "inquiryBot": {
+    "launcher": "Start a project request",
+    "title": "BGTS Assistant",
+    "subtitle": "Project intake assistant",
+    "close": "Close",
+    "newChat": "New chat",
+    "confirmNewChat": "The current conversation will be cleared. Start a new chat?",
+    "placeholder": "Type your message…",
+    "send": "Send",
+    "composerHint": "Enter to send · Shift+Enter for a new line",
+    "typing": "Assistant is typing",
+    "submitted": "Request saved",
+    "blocked": "This conversation has ended. Start a new chat to continue.",
+    "networkError": "Couldn't reach the server. Check your connection and try again.",
+    "unavailable": "The assistant is unavailable right now. Please try again later.",
+    "retry": "Retry"
+  },
   "cookies": {
     "title": "We value your privacy",
     "description": "We use cookies to enhance your browsing experience, serve personalised ads or content, and analyse our traffic. By clicking \"Accept All\", you consent to our use of cookies.",
