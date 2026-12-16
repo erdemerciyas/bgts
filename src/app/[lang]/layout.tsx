@@ -12,8 +12,8 @@ import { GoogleAnalyticsPageView } from "@/components/analytics/GoogleAnalyticsP
 import CookieConsent from "@/components/cookies/CookieConsent";
 import { buildAlternates, buildOgUrl, ogLocale, SITE_URL } from "@/lib/seo";
 import { getDictionary } from "@/get-dictionary";
-import { htmlLang, i18n, type Locale } from "@/i18n-config";
-// import ChatbotWidget from "@/components/chat/ChatbotWidget"; // Temporarily disabled
+import { dictionaryKey, htmlLang, i18n, type Locale } from "@/i18n-config";
+import InquiryWidget from "@/components/inquiry/InquiryWidget";
 
 export function generateStaticParams() {
   return i18n.locales.map((lang) => ({ lang }));
@@ -146,6 +146,9 @@ export default async function RootLayout(props: {
           {children}
         </SiteChrome>
         <CookieConsent dict={dict.cookies} />
+        {process.env.INQUIRY_BOT_API_URL && (
+          <InquiryWidget lang={dictionaryKey(params.lang as Locale)} dict={dict.inquiryBot} />
+        )}
         <GoogleAnalytics />
         <Suspense fallback={null}>
           <GoogleAnalyticsPageView />

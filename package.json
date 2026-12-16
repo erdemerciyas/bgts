@@ -14,12 +14,11 @@
     "test:ui": "vitest --ui",
     "test:coverage": "vitest --coverage",
     "gmail:auth": "node scripts/gmail-get-refresh-token.mjs",
-    "db:init": "node --env-file=.env.local scripts/scholarship-db-init.mjs"
+    "db:init": "node --env-file=.env.local scripts/scholarship-db-init.mjs",
+    "inquiry:dev": "node --env-file=.env.local scripts/inquiry-bot-dev.mjs"
   },
   "dependencies": {
-    "@ai-sdk/openai": "^0.0.72",
     "@neondatabase/serverless": "^1.1.0",
-    "ai": "^3.4.33",
     "clsx": "^2.1.1",
     "exceljs": "^4.4.0",
     "framer-motion": "^12.23.26",

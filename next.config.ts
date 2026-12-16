@@ -75,7 +75,7 @@ const nextConfig: NextConfig = {
               "style-src 'self' 'unsafe-inline' https://vercel.live",
               "img-src 'self' data: blob: https://*.unsplash.com https://i.pravatar.cc https://*.vidyard.com https://vercel.live https://*.vercel.com",
               "font-src 'self' data:",
-              "connect-src 'self' https://*.google-analytics.com https://*.googletagmanager.com https://api.groq.com https://vercel.live wss://*.vercel.live",
+              "connect-src 'self' https://*.google-analytics.com https://*.googletagmanager.com https://vercel.live wss://*.vercel.live",
               "frame-src 'self' https://*.vidyard.com https://www.youtube.com https://youtube.com https://vercel.live",
             ].join("; ")
           },

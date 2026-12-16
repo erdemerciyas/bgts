@@ -74,11 +74,11 @@ Persistent state exists only in two features:
 
 ## API routes
 
-`/api/chat` (edge, streaming), `/api/contact`, `/api/application`, `/api/scholarship` (+ `/export`), `/api/league/{send-code,verify,submit,question,reveal,health}`. Every input is validated with a Zod schema defined in the route or in `src/lib/*/schema.ts`; HTML in emails is escaped before interpolation.
+`/api/contact`, `/api/application`, `/api/scholarship` (+ `/export`), `/api/league/{send-code,verify,submit,question,reveal,health}`, `/api/inquiry/{config,session,chat}` (proxy to the inquiry bot). Every input is validated with a Zod schema defined in the route or in `src/lib/*/schema.ts`; HTML in emails is escaped before interpolation.
 
 Email goes through the **Gmail API with OAuth2** ([src/lib/email.ts](src/lib/email.ts)) — not SMTP. Sender is `GMAIL_USER`, recipient `CONTACT_EMAIL`, `Reply-To` is the form submitter.
 
-The chat route reaches Groq (`llama-3.3-70b-versatile`) through `@ai-sdk/openai`'s `createOpenAI` pointed at Groq's OpenAI-compatible `baseURL`. The chatbot widget itself is deliberately commented out in `src/app/[lang]/layout.tsx`.
+There is no in-site AI chatbot. The project-request bot is the external `inquiry-bot` service (Bitbucket, `development` branch), reached server-to-server: the bot only allows this site's server IP, so the browser never calls it. `src/components/inquiry/InquiryWidget.tsx` calls `/tr/api/inquiry/{config,session,chat}`, which forward to `INQUIRY_BOT_API_URL` via `src/lib/inquiry/bot.ts` (passing the visitor IP as `X-Forwarded-For`). The widget renders only when that variable is set. Don't change the bot from this repo.
 
 ## UI conventions
 

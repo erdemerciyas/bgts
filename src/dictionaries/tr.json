@@ -3588,6 +3588,23 @@
     "other_images": "Diğer Görseller",
     "main_image": "Ana Görsel"
   },
+  "inquiryBot": {
+    "launcher": "Proje talebi oluştur",
+    "title": "BGTS Asistan",
+    "subtitle": "Proje talep asistanı",
+    "close": "Kapat",
+    "newChat": "Yeni sohbet",
+    "confirmNewChat": "Mevcut sohbet silinecek. Yeni sohbet başlatılsın mı?",
+    "placeholder": "Mesajınızı yazın…",
+    "send": "Gönder",
+    "composerHint": "Enter ile gönder · Shift+Enter yeni satır",
+    "typing": "Asistan yazıyor",
+    "submitted": "Talep kaydedildi",
+    "blocked": "Bu sohbet sonlandı. Devam etmek için yeni bir sohbet başlatın.",
+    "networkError": "Sunucuya ulaşılamadı. Bağlantınızı kontrol edip tekrar deneyin.",
+    "unavailable": "Asistan şu anda kullanılamıyor. Lütfen daha sonra tekrar deneyin.",
+    "retry": "Tekrar dene"
+  },
   "cookies": {
     "title": "Gizliliğinize değer veriyoruz",
     "description": "Tarama deneyiminizi geliştirmek, kişiselleştirilmiş reklamlar veya içerik sunmak ve trafiğimizi analiz etmek için çerezler kullanıyoruz. \"Tümünü Kabul Et\"e tıklayarak çerez kullanımımıza onay vermiş olursunuz.",
