@@ -4,6 +4,7 @@ import { useCallback, useEffect, useRef, useState, type FormEvent, type Keyboard
 import { Bot, MessageSquarePlus, Plus, SendHorizontal, Ticket, X } from "lucide-react";
 import { withBasePath } from "@/lib/base-path";
 import { cn } from "@/lib/utils";
+import { useTypewriter } from "./useTypewriter";
 
 type ChatState = "collecting" | "confirming" | "submitted" | "blocked" | "expired";
 type BotConfig = { greeting: Record<string, string>; default_language: string; max_message_chars: number };
@@ -55,6 +56,9 @@ export default function InquiryWidget({ lang, dict }: InquiryWidgetProps) {
     });
     const [pending, setPending] = useState(false);
     const [draft, setDraft] = useState("");
+    // Yalnızca pencere açıkken gelen bot yanıtları yazılarak gösterilir; sayfa yenilenince ya da pencere
+    // yeniden açılınca önceki mesajlar tam görünür (repodaki arayüzle aynı).
+    const [typedIds, setTypedIds] = useState<Set<number>>(() => new Set());
     const logRef = useRef<HTMLDivElement>(null);
     const inputRef = useRef<HTMLTextAreaElement>(null);
 
@@ -111,6 +115,9 @@ export default function InquiryWidget({ lang, dict }: InquiryWidgetProps) {
         }
 
         const { status, body } = result;
+        const replyId = Date.now() + 1;
+        const role: Message["role"] = body?.reply && status < 500 ? "bot" : "error";
+        if (role === "bot") setTypedIds((s) => new Set(s).add(replyId));
         setData((d) => {
             // 409: önceki mesaj hâlâ işleniyor; sohbetin durumu hakkında bilgi vermez.
             const state = status === 409 ? d.state : (body?.state ?? d.state);
@@ -119,11 +126,7 @@ export default function InquiryWidget({ lang, dict }: InquiryWidgetProps) {
                 token: state === "expired" ? null : (token ?? d.token),
                 messages: [
                     ...d.messages,
-                    {
-                        id: Date.now() + 1,
-                        role: body?.reply && status < 500 ? "bot" : "error",
-                        text: body?.reply ?? dict.networkError,
-                    },
+                    { id: replyId, role, text: body?.reply ?? dict.networkError },
                 ],
                 state,
                 ticketId: body?.ticket_id ?? d.ticketId,
@@ -131,6 +134,11 @@ export default function InquiryWidget({ lang, dict }: InquiryWidgetProps) {
         });
         setPending(false);
         inputRef.current?.focus({ preventScroll: true });
+    };
+
+    const close = () => {
+        setOpen(false);
+        setTypedIds(new Set());
     };
 
     const submit = (e?: FormEvent) => {
@@ -184,7 +192,7 @@ export default function InquiryWidget({ lang, dict }: InquiryWidgetProps) {
                         </button>
                         <button
                             type="button"
-                            onClick={() => setOpen(false)}
+                            onClick={close}
                             aria-label={dict.close}
                             className="rounded-full p-2 transition hover:bg-white/15"
                         >
@@ -204,7 +212,7 @@ export default function InquiryWidget({ lang, dict }: InquiryWidgetProps) {
                             greeting && <Bubble role="bot" text={greeting} />
                         )}
                         {data.messages.map((m) => (
-                            <Bubble key={m.id} role={m.role} text={m.text} />
+                            <Bubble key={m.id} role={m.role} text={m.text} typed={typedIds.has(m.id)} />
                         ))}
                         {pending && (
                             <div className="flex" aria-label={dict.typing}>
@@ -267,8 +275,9 @@ export default function InquiryWidget({ lang, dict }: InquiryWidgetProps) {
             <button
                 type="button"
                 onClick={() => {
-                    if (!open && !config) void loadConfig();
-                    setOpen(!open);
+                    if (open) return close();
+                    if (!config) void loadConfig();
+                    setOpen(true);
                 }}
                 aria-expanded={open}
                 aria-label={open ? dict.close : dict.launcher}
@@ -281,10 +290,16 @@ export default function InquiryWidget({ lang, dict }: InquiryWidgetProps) {
     );
 }
 
-function Bubble({ role, text }: { role: Message["role"]; text: string }) {
+function Bubble({ role, text, typed = false }: { role: Message["role"]; text: string; typed?: boolean }) {
+    const { animated, shown, done, finish } = useTypewriter(text, typed);
+    // Tıklama kalanını hemen gösterir; metin seçimini bitiren tıklama hariç (ziyaretçi kopyalıyordur).
+    const skip = () => {
+        if (!window.getSelection()?.toString()) finish();
+    };
     return (
         <div className={cn("flex", role === "user" && "justify-end")}>
             <div
+                onClick={animated && !done ? skip : undefined}
                 className={cn(
                     "max-w-[85%] whitespace-pre-wrap break-words rounded-2xl px-3.5 py-2.5 text-sm leading-relaxed",
                     role === "user" && "rounded-br-sm bg-corporate-secondary text-white",
@@ -292,7 +307,19 @@ function Bubble({ role, text }: { role: Message["role"]; text: string }) {
                     role === "error" && "rounded-bl-sm bg-red-50 text-red-800 ring-1 ring-red-200",
                 )}
             >
-                {text}
+                {animated ? (
+                    // Yazılmamış kısım yerinde ama görünmez: balon baştan son boyutunda olur. Ekran okuyucu
+                    // metni bir kez, tam okur; hareket eden kısım ondan gizlidir.
+                    <>
+                        <span className="sr-only">{text}</span>
+                        <span aria-hidden="true">
+                            {text.slice(0, shown)}
+                            <span className="invisible">{text.slice(shown)}</span>
+                        </span>
+                    </>
+                ) : (
+                    text
+                )}
             </div>
         </div>
     );
