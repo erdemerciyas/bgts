@@ -41,6 +41,11 @@ const ROUTES: { path: string; priority: number; changeFrequency: 'monthly' | 'we
   { path: '/connected', priority: 0.7, changeFrequency: 'monthly' },
   { path: '/culture', priority: 0.6, changeFrequency: 'monthly' },
   { path: '/learning', priority: 0.6, changeFrequency: 'monthly' },
+  { path: '/life-at-bgts', priority: 0.6, changeFrequency: 'monthly' },
+  { path: '/life-at-bgts/rowing-team', priority: 0.5, changeFrequency: 'monthly' },
+  { path: '/life-at-bgts/hiking-club', priority: 0.5, changeFrequency: 'monthly' },
+  { path: '/life-at-bgts/digital-exhibition', priority: 0.5, changeFrequency: 'monthly' },
+  { path: '/life-at-bgts/other-events', priority: 0.5, changeFrequency: 'monthly' },
 
   // Kaynaklar
   { path: '/resources/analyses', priority: 0.7, changeFrequency: 'weekly' },

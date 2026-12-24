@@ -3687,6 +3687,11 @@
     }
   },
   "breadcrumb": {
+    "life-at-bgts": "Life at BGTS",
+    "rowing-team": "BGTS Rowing Team",
+    "hiking-club": "Hiking Club",
+    "digital-exhibition": "Digital Exhibition",
+    "other-events": "Other Events",
     "home": "Home",
     "services": "Services",
     "industries": "Industries",
@@ -4295,6 +4300,75 @@
           ]
         }
       ]
+    }
+  },
+  "life": {
+    "title": "Life at BGTS!",
+    "tagline": "Life is better together.",
+    "close": "Close",
+    "prev": "Previous",
+    "next": "Next",
+    "all": "All events",
+    "metaDescription": "Social life at BGTS: our rowing team, hiking club, digital exhibition and the other events that bring us together.",
+    "items": {
+      "rowing-team": {
+        "title": "BGTS Rowing Team",
+        "date": "12 October 2026",
+        "event": "BGTS Team took on the Dragon Boat Race.",
+        "tagline": "We Row Together.",
+        "videoTitle": "DragonFest: Catch the Rhythm",
+        "heading": "One goal, one rhythm.",
+        "text": "We take our team spirit to the water, gathering new experiences and achievements through the unifying power of sport.",
+        "alts": [
+          "Team member carrying the BGTS Team flag",
+          "Three team members in BGTS shirts with arms crossed",
+          "Three team members posing together by the sea",
+          "Three team members around the drum at the race venue",
+          "BGTS Rowing Team group photo"
+        ]
+      },
+      "hiking-club": {
+        "title": "Hiking Club",
+        "date": "21 September 2026",
+        "event": "Belgrad Forest Hike",
+        "tagline": "",
+        "heading": "We meet in nature.",
+        "text": "We take a short break from the pace of the city, reconnect with nature and discover new trails together.",
+        "alts": [
+          "Group walking a sunlit forest trail",
+          "Five people walking side by side on a hilltop",
+          "Hiking boots on a dirt path",
+          "Green mountain and valley view"
+        ]
+      },
+      "digital-exhibition": {
+        "title": "Digital Exhibition",
+        "date": "1 – 15 December 2026",
+        "event": "BGTS Employees' Digital Exhibition",
+        "tagline": "",
+        "heading": "Where art meets technology.",
+        "text": "We explore the many colors of creativity and the inspiring possibilities of the digital world.",
+        "alts": [
+          "Digital flower made of blue and pink light",
+          "Two people watching a light curtain installation",
+          "Person walking through a neon-framed corridor",
+          "Digital wave made of blue particles"
+        ]
+      },
+      "other-events": {
+        "title": "Other Events",
+        "date": "28 November 2026",
+        "event": "BGTS Get-Together",
+        "tagline": "",
+        "heading": "Many more events, always together.",
+        "text": "From social gatherings to workshops, we spend time together at all kinds of events and strengthen our bonds.",
+        "alts": [
+          "Three people laughing and chatting outdoors",
+          "Gathering area with deck chairs under the trees",
+          "Handmade ceramic mug held at a workshop",
+          "Group sitting and chatting on the grass"
+        ]
+      }
     }
   }
 }

@@ -14,6 +14,9 @@ import { buildAlternates, buildOgUrl, ogLocale, SITE_URL } from "@/lib/seo";
 import { getDictionary } from "@/get-dictionary";
 import { dictionaryKey, htmlLang, i18n, type Locale } from "@/i18n-config";
 import InquiryWidget from "@/components/inquiry/InquiryWidget";
+import LifeDrawer from "@/components/life/LifeDrawer";
+import LifeHero from "@/components/life/LifeHero";
+import LifeBento from "@/components/life/LifeBento";
 
 export function generateStaticParams() {
   return i18n.locales.map((lang) => ({ lang }));
@@ -142,6 +145,14 @@ export default async function RootLayout(props: {
           header={<Header dict={dict.header} />}
           breadcrumb={<GlobalBreadcrumb />}
           footer={<Footer dict={dict.footer} legal={dict.legal.common} lang={params.lang} />}
+          sideTab={
+            <LifeDrawer label={dict.life.title} closeLabel={dict.life.close}>
+              <LifeHero compact as="h2" title={dict.life.title} tagline={dict.life.tagline} />
+              <div className="p-3 md:p-4">
+                <LifeBento compact lang={params.lang} items={dict.life.items} headingAs="h3" />
+              </div>
+            </LifeDrawer>
+          }
         >
           {children}
         </SiteChrome>

@@ -2,7 +2,10 @@
   "permissions": {
     "allow": [
       "Bash(git commit -m ' *)",
-      "Bash(npx vercel *)"
+      "Bash(npx vercel *)",
+      "mcp__claude-in-chrome__tabs_context_mcp",
+      "ClaudeInChromeDomain(localhost:3100)",
+      "mcp__claude-in-chrome__tabs_create_mcp"
     ]
   },
   "enabledPlugins": {

@@ -13,6 +13,8 @@ export interface BreadcrumbItem {
   label: string
   href: string
   icon?: LucideIcon
+  /** Ara basamağın kendi sayfası varsa tıklanabilir olur */
+  linked?: boolean
 }
 
 interface BreadcrumbProps {
@@ -88,7 +90,7 @@ export default function Breadcrumb({ items, className, showHome = true, homeLabe
                         {item.icon && <item.icon className="w-4 h-4 inline mr-1.5" />}
                         {item.label}
                       </span>
-                    ) : item.href === homeHref ? (
+                    ) : item.href === homeHref || item.linked ? (
                       <Link
                         href={item.href}
                         className={cn(

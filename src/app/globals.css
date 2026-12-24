@@ -36,6 +36,13 @@
   --color-corporate-tertiary: #00A8A8;
   --color-corporate-warm: #E85D4C;
 
+  /* BGTS'de Hayat: kulakçık ve etkinlik vurgu renkleri */
+  --color-life-tab: #FFE00D;
+  --color-life-blue: #2BA7ED;
+  --color-life-green: #80D130;
+  --color-life-purple: #A261E5;
+  --color-life-yellow: #FACD03;
+
   --animate-blob: blob 7s infinite;
   --animate-float: float 6s ease-in-out infinite;
   --animate-fade-in-up: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
