@@ -213,6 +213,15 @@ export const SEARCH_ITEMS: SearchItem[] = [
 
     // Kariyer
     {
+        title: "BGTS'de Hayat",
+        description: "Kürek takımı, yürüyüş kulübü, dijital sergi ve diğer sosyal etkinliklerimiz.",
+        titleEn: "Life at BGTS",
+        descriptionEn: "Our rowing team, hiking club, digital exhibition and other social events.",
+        href: "/life-at-bgts",
+        category: "Kariyer",
+        tags: ["hayat", "etkinlik", "sosyal", "kürek", "yürüyüş", "sergi", "life", "events", "social", "rowing", "hiking", "exhibition"]
+    },
+    {
         title: "ConnectED",
         description: "Seçmeden yerleştirmeye uzanan deneyim ve gelişim programı. Bağ kur, deneyim kazan, geliş.",
         titleEn: "ConnectED",

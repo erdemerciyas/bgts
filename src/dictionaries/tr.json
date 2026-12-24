@@ -3682,6 +3682,11 @@
     }
   },
   "breadcrumb": {
+    "bgtsde-hayat": "BGTS'de Hayat",
+    "rowing-team": "BGTS Rowing Team",
+    "yuruyus-kulubu": "Yürüyüş Kulübü",
+    "dijital-sergi": "Dijital Sergi",
+    "diger-etkinlikler": "Diğer Etkinlikler",
     "home": "Ana Sayfa",
     "hakkimizda": "Hakkımızda",
     "iletisim": "İletişim",
@@ -4341,6 +4346,75 @@
           ]
         }
       ]
+    }
+  },
+  "life": {
+    "title": "BGTS'de Hayat!",
+    "tagline": "Hayat, birlikte daha güzel.",
+    "close": "Kapat",
+    "prev": "Önceki",
+    "next": "Sonraki",
+    "all": "Tüm etkinlikler",
+    "metaDescription": "BGTS'de sosyal hayat: kürek takımımız, yürüyüş kulübümüz, dijital sergimiz ve birlikte buluştuğumuz diğer etkinlikler.",
+    "items": {
+      "rowing-team": {
+        "title": "BGTS Rowing Team",
+        "date": "12 Ekim 2026",
+        "event": "Dragon Boat Yarışı'nda BGTS Team sahadaydı.",
+        "tagline": "We Row Together.",
+        "videoTitle": "DragonFest: Ritmi Yakala",
+        "heading": "Aynı hedefe, aynı ritimle.",
+        "text": "Takım ruhumuzu suya taşıyor, sporun birleştirici gücüyle yeni deneyimler ve başarılar biriktiriyoruz.",
+        "alts": [
+          "BGTS Team bayrağını taşıyan takım üyesi",
+          "BGTS tişörtleriyle kollarını kavuşturmuş üç takım üyesi",
+          "Sahilde birlikte poz veren üç takım üyesi",
+          "Yarış alanında davulun başındaki üç takım üyesi",
+          "BGTS Rowing Team toplu fotoğrafı"
+        ]
+      },
+      "hiking-club": {
+        "title": "Yürüyüş Kulübü",
+        "date": "21 Eylül 2026",
+        "event": "Belgrad Ormanı Yürüyüşü",
+        "tagline": "",
+        "heading": "Doğada buluşuyoruz.",
+        "text": "Şehrin temposuna kısa bir ara veriyor, doğayla buluşuyor ve birlikte yeni rotalar keşfediyoruz.",
+        "alts": [
+          "Güneş ışığında orman yolunda yürüyen grup",
+          "Tepede yan yana yürüyen beş kişi",
+          "Toprak patikada yürüyüş botları",
+          "Yeşil dağ ve vadi manzarası"
+        ]
+      },
+      "digital-exhibition": {
+        "title": "Dijital Sergi",
+        "date": "1 – 15 Aralık 2026",
+        "event": "BGTS Çalışanları Dijital Sergisi",
+        "tagline": "",
+        "heading": "Sanat ve teknolojiyi buluşturuyoruz.",
+        "text": "Yaratıcılığın farklı renklerini ve dijital dünyanın ilham veren olanaklarını keşfediyoruz.",
+        "alts": [
+          "Mavi ve pembe ışıklardan oluşan dijital çiçek",
+          "Işık perdesi enstalasyonunu izleyen iki kişi",
+          "Neon çerçeveli koridorda yürüyen bir kişi",
+          "Mavi parçacıklardan oluşan dijital dalga"
+        ]
+      },
+      "other-events": {
+        "title": "Diğer Etkinlikler",
+        "date": "28 Kasım 2026",
+        "event": "BGTS Buluşması",
+        "tagline": "",
+        "heading": "Birlikte nice etkinlikte buluşuyoruz.",
+        "text": "Sosyal buluşmalardan atölyelere uzanan farklı etkinliklerle birlikte vakit geçiriyor ve bağlarımızı güçlendiriyoruz.",
+        "alts": [
+          "Açık havada gülerek sohbet eden üç kişi",
+          "Ağaçların altında şezlonglu buluşma alanı",
+          "Atölyede elde tutulan seramik kupa",
+          "Çimlerde oturup sohbet eden grup"
+        ]
+      }
     }
   }
 }

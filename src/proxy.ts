@@ -250,5 +250,5 @@ export function proxy(request: NextRequest) {
 export const config = {
   // Yalnızca i18n veya api içeren yollarda regex kurallarını çalıştırır
   // Statik dosyaları dışarıda tutar (kapsamlı matcher)
-  matcher: ['/((?!_next/static|_next/image|favicon.ico|.*\\.(?:svg|png|jpg|jpeg|gif|webp)$).*)'],
+  matcher: ['/((?!_next/static|_next/image|favicon.ico|.*\\.(?:svg|png|jpg|jpeg|gif|webp|mp4)$).*)'],
 };

@@ -24,6 +24,9 @@ const SEGMENT_ICONS: Record<string, any> = {
     "iletisim": Phone,
 }
 
+// Kendi sayfası olan üst basamaklar (diğerleri yalnızca metin olarak gösterilir)
+const LINKED_SEGMENTS = ["bgtsde-hayat", "life-at-bgts"]
+
 const LOCALES: readonly string[] = i18n.locales;
 
 type BreadcrumbDict = Record<string, string>;
@@ -67,7 +70,8 @@ export default function GlobalBreadcrumb() {
         return {
             label,
             href,
-            icon
+            icon,
+            linked: LINKED_SEGMENTS.includes(segment)
         }
     })
 

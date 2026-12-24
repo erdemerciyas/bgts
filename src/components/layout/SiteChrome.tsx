@@ -4,6 +4,7 @@ type Props = {
   header: React.ReactNode;
   breadcrumb: React.ReactNode;
   footer: React.ReactNode;
+  sideTab: React.ReactNode;
   children: React.ReactNode;
 };
 
@@ -15,6 +16,7 @@ export default async function SiteChrome({
   header,
   breadcrumb,
   footer,
+  sideTab,
   children,
 }: Props) {
   const headerStore = await headers();
@@ -34,6 +36,7 @@ export default async function SiteChrome({
       {breadcrumb}
       <main className="flex-1">{children}</main>
       {footer}
+      {sideTab}
     </div>
   );
 }
