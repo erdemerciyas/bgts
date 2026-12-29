@@ -48,7 +48,7 @@ const nextConfig: NextConfig = {
             { source: "/tombala", destination: gameOrigin + "/tombala" },
             { source: "/tombala/:path*", destination: gameOrigin + "/tombala/:path*" },
           ]
-        : gamePreview ? [{ source: "/tombala", destination: "/tombala/index.html" }] : []),
+        : gamePreview ? [{ source: "/tr/tombala", destination: "/tr/tombala/index.html" }] : []),
       // Locale altından istenen manifest kök dosyaya yönlendirilir
       { source: "/tr/manifest.webmanifest", destination: "/manifest.webmanifest" },
       { source: "/eng/manifest.webmanifest", destination: "/manifest.webmanifest" },
@@ -58,7 +58,7 @@ const nextConfig: NextConfig = {
   async headers() {
     return [
       {
-        source: '/tombala/:path*',
+        source: gamePreview ? '/tr/tombala/:path*' : '/tombala/:path*',
         headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }],
       },
       {

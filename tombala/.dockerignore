@@ -4,6 +4,8 @@
 !server.js
 !auth.js
 !game.js
+!rules.mjs
+!mail.js
 !store.js
 !public/
 !public/**

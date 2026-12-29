@@ -2,7 +2,7 @@ const { test } = require('node:test');
 const assert = require('node:assert/strict');
 const nodemailer = require('nodemailer');
 const { create } = require('../server');
-for (const path of ['', '/tombala'])
+for (const path of ['', '/tombala', '/tr/tombala'])
   test(
     (path || '/') +
       ' Üretim modunda kod yalnızca e-posta taşıyıcısına gider ve oturum HTTPS gerektirir',

@@ -1,6 +1,5 @@
 const { randomInt, randomBytes, createHash, createHmac, timingSafeEqual } = require('node:crypto');
 const { rateLimit } = require('express-rate-limit');
-const mailer = require('nodemailer');
 const { check } = require('./game');
 const hash = (s) => createHash('sha256').update(s).digest('hex');
 const company = /^[a-z0-9][a-z0-9._+-]{0,63}@(bgts\.com|bgts\.com\.tr)$/;
@@ -8,26 +7,12 @@ const clean = (s) =>
   String(s ?? '')
     .trim()
     .toLowerCase();
-function setupAuth(app, store, env, dev, basePath, disconnect) {
+function setupAuth(app, store, env, dev, basePath, sendMail, disconnect) {
   const admins = new Set(
     (env.ADMIN_EMAILS || (dev ? 'moderator@bgts.com' : '')).split(',').map(clean),
   );
   if (![...admins].every((x) => company.test(x)))
     throw Error('ADMIN_EMAILS için geçerli şirket adresleri girin.');
-  const port = Number(env.SMTP_PORT || 587);
-  if (!dev && (!env.SMTP_HOST || !env.SMTP_FROM || !env.SMTP_USER || !env.SMTP_PASS))
-    throw Error('SMTP ayarları eksik. OKU.md dosyasını kontrol edin.');
-  const transport = dev
-    ? null
-    : mailer.createTransport({
-        host: env.SMTP_HOST,
-        port,
-        secure: port === 465,
-        requireTLS: true,
-        auth: { user: env.SMTP_USER, pass: env.SMTP_PASS },
-        connectionTimeout: 12000,
-        socketTimeout: 20000,
-      });
   const cookie = basePath
     ? dev
       ? 'bgts-tombala'
@@ -95,8 +80,7 @@ function setupAuth(app, store, env, dev, basePath, disconnect) {
     sent.set(email, now + (dev ? 1000 : 60000));
     if (!dev) {
       try {
-        await transport.sendMail({
-          from: env.SMTP_FROM,
+        await sendMail({
           to: email,
           subject: 'BGTS Tombala giriş kodu',
           text:
@@ -106,7 +90,7 @@ function setupAuth(app, store, env, dev, basePath, disconnect) {
         });
       } catch (e) {
         sent.delete(email);
-        console.error('SMTP gönderimi başarısız', e.code);
+        console.error('Kod gönderilemedi', e.response?.status || e.code || 'mail');
         return res.status(503).json({ error: 'Kod gönderilemedi. Biraz sonra tekrar dene.' });
       }
     }

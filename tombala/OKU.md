@@ -2,20 +2,22 @@
 
 Bu sürümde tek bir ortak masa var. Üç boyutlu çekiliş makinesi Three.js ile tarayıcıda çalışır. Kartları, süreleri, çekilişi, işaretleri ve ödülleri Node.js sunucusu yönetir. Moderatörün tarayıcısı kapansa bile otomatik tur sürer. Elle çekimde bir moderatörün düğmeye basması gerekir.
 
+[Sistem ekibi için kurulum kontrol listesi](SISTEM.md)
+
 ## BGTS web sitesi ve Vercel
 
 Kaynaklar bu dizinde bağımsız bir Node uygulamasıdır. Bu belgedeki Docker, npm ve sunucu komutlarını aksi belirtilmedikçe tombala dizininden çalıştırın. Sitenin ana dizinindeki Next.js uygulaması ve server.js değişmeden kendi web sunucusunu kullanır.
 
 ### Önizleme
 
-- Ana sitede Vercel Preview derlemesi, TOMBALA_ORIGIN tanımlı değilse /tombala altında üç sanal oyuncu ve bir moderatör ile deneme sunar. Deneme masasına katıl, Kartları dağıt ve Başlat düğmelerini kullanın. Tek sekmeye aittir. E-posta, ortak oturum ve kalıcı kayıt yoktur. Yenileme masayı sıfırlar.
-- Yerelde web sitesi kökünde npm ci ardından TOMBALA_PREVIEW=1 ortam değişkeni ile npm run dev çalıştırın. Sayfayı http://localhost:3000/tombala üzerinden açın. Tarayıcı testi için tombala içinde npm ci ve node test/site-preview.cjs http://localhost:3000/tombala çalıştırın.
-- npm run build ve npm run dev komutları scripts/prepare-tombala.mjs ile public/tombala çıktısını üretir. Bu otomatik dizini elle düzenlemeyin. Önizleme ve gerçek sunucu aynı rules.mjs dosyasını kullanır. Gerçek çekilişlerde rastgele sayıları sunucu seçer.
+- Ana sitede Vercel Preview derlemesi, TOMBALA_ORIGIN tanımlı değilse /tr/tombala altında üç sanal oyuncu ve bir moderatör ile deneme sunar. Deneme masasına katıl, Kartları dağıt ve Başlat düğmelerini kullanın. Tek sekmeye aittir. E-posta, ortak oturum ve kalıcı kayıt yoktur. Yenileme masayı sıfırlar.
+- Yerelde web sitesi kökünde npm ci ardından TOMBALA_PREVIEW=1 ortam değişkeni ile npm run dev çalıştırın. Sayfayı http://localhost:3000/tr/tombala üzerinden açın. /tombala adresi de sitenin varsayılan dil yönlendirmesiyle buraya ulaşır. Vercel önizlemesi oturum istiyorsa projeye erişimi olan hesapla giriş yapın. Tarayıcı testi için tombala içinde npm ci ve node test/site-preview.cjs http://localhost:3000/tombala çalıştırın.
+- npm run build ve npm run dev komutları scripts/prepare-tombala.mjs ile public/tr/tombala çıktısını üretir. Bu otomatik dizini elle düzenlemeyin. Önizleme ve gerçek sunucu aynı rules.mjs dosyasını kullanır. Gerçek çekilişlerde rastgele sayıları sunucu seçer.
 - Production derlemesi, iki değişken de boşsa oyunu yayınlamaz. bgts.vercel.app ana dalında tek sekmeli test istenirse yalnızca ilgili Vercel ortamında TOMBALA_PREVIEW=1 tanımlayıp yeniden derleyin. Bu ayarı şirket sunucusuna taşımayın.
 
 ### Çevrimiçi ortak masa
 
-1. Ayrı bir kalıcı sunucuda aşağıdaki Personel yayını adımlarını uygulayın. Test için ayrı veri dizini, moderatör listesi ve SMTP hesabı kullanın. Oyun sunucusunun PUBLIC_URL değeri ziyaretçinin gördüğü tam adres olmalıdır. Örneğin https://bgts.vercel.app/tombala veya ilgili dalın sabit önizleme adresi ve /tombala yolu.
+1. Ayrı bir kalıcı sunucuda aşağıdaki Personel yayını adımlarını uygulayın. Test için ayrı veri dizini ve moderatör listesi kullanın. Oyun sunucusunun PUBLIC_URL değeri ziyaretçinin gördüğü tam adres olmalıdır. Örneğin https://bgts.vercel.app/tombala veya ilgili dalın sabit önizleme adresi ve /tombala yolu.
 2. Next.js üzerinden geçilecekse web projesine yalnızca sunucu tarafında TOMBALA_ORIGIN değişkeni ile oyuna ayrılmış HTTPS kökenini verin. Örnek değer https://game-origin.example.org şeklindedir. Bu hedef aynı siteye geri dönmemeli ve /tombala ön ekini kabul etmelidir. Next.js yeniden derlendiğinde bu ayar tek sekmeli önizlemenin yerini alır. next.config.ts yönlendirmeleri zaten içerir. İkinci kez vercel.json eklemeyin. Canlı masada NEXT_PUBLIC_BASE_PATH boş olmalıdır.
 3. bgts.com üzerinde mevcut kurulum yalnız /tr altını Next.js'e gönderiyorsa BT ekibi /tombala ve alt yollarını da açıkça yönlendirmelidir. Önerilen yöntem deploy/tombala.conf ile doğrudan oyun sunucusuna iletmektir. Bu yöntemde Next.js için ekstra ayar gerekmez. Ana sitenin diğer yolları korunur.
 4. Canlıya geçmeden iki farklı cihaz ve ayrı kurumsal adreslerle giriş, ortak çekiliş, otomatik tur, ödüller ve yeniden bağlantı adımlarını doğrulayın. Deneme masası bu kontrolün yerine geçmez.
@@ -52,15 +54,15 @@ Diğer kazananların adları, ortak kazanan listeleri ve yüklenemeyen kayıtlar
 
 ## Personel yayını
 
-Kurumsal alan adında HTTPS sağlayan bir ters vekil, tek bir Node.js süreci, yazılabilir kalıcı disk ve TLS destekli kurumsal SMTP hesabı gerekir. **Eski moderatör bağlantıları geçersizdir.** Rolü sunucudaki doğrulanmış adres listesi belirler.
+Kurumsal alan adında HTTPS sağlayan bir ters vekil, tek bir Node.js süreci, yazılabilir kalıcı disk ve Gmail API veya TLS destekli kurumsal SMTP hesabı gerekir. **Eski moderatör bağlantıları geçersizdir.** Rolü sunucudaki doğrulanmış adres listesi belirler.
 
 1. `.env.example` dosyasını sunucuda `.env` olarak kopyalayın veya değişkenleri doğrudan çalıştırma ortamında tanımlayın. Gizli değerleri kaynak koduna ve dağıtım paketine eklemeyin.
 2. `NODE_ENV=production` ve `PUBLIC_URL=https://bgts.com/tombala` ayarlayın. Bu adres davet bağlantısını ve QR kodunu belirler. Tarayıcı hem `/tombala` hem de `/tombala/` üzerinden oyuna ulaşır. İsteklerde `Origin` değeri `https://bgts.com` olmalıdır.
 3. `ADMIN_EMAILS` alanına gerçek moderatör adreslerini virgülle ayırarak yazın. Her kullanıcı ve moderatör için yalnızca @bgts.com.tr ve @bgts.com kabul edilir. Erişim, posta kutusunun kontrolüne dayanır. İki ayrı posta adresi iki ayrı oyuncu sayılır.
-4. `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS` ve `SMTP_FROM` alanlarını BT ekibinin verdiği değerlerle doldurun. 587 için STARTTLS, 465 için doğrudan TLS kullanılır. Kod beş dakika geçerlidir. Beş yanlış deneme, yeni kod veya başarılı giriş eski kodu geçersiz kılar. Adres başına yeniden gönderim aralığı 60 saniyedir. Sunucu yeniden başlarsa gönderilmiş ancak kullanılmamış kodlar yenilenmelidir.
+4. BGTS sitesinin Gmail API ayarları için `MAIL_PROVIDER=gmail` seçin. Aynı `GMAIL_CLIENT_ID`, `GMAIL_CLIENT_SECRET`, `GMAIL_REFRESH_TOKEN` ve `GMAIL_USER` değişkenlerini oyun sürecine güvenli şekilde tanımlayın. Vercel proje ayarları Git ile taşınmaz. Mevcut gönderenin `gmail.send` izni ve geçerli yenileme belirteci gereklidir. Alternatif SMTP kurulumu için `MAIL_PROVIDER=smtp` seçin ve `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS` ve `SMTP_FROM` alanlarını BT ekibinin verdiği değerlerle doldurun. 587 için STARTTLS, 465 için doğrudan TLS kullanılır. Kod beş dakika geçerlidir. Beş yanlış deneme, yeni kod veya başarılı giriş eski kodu geçersiz kılar. Adres başına yeniden gönderim aralığı 60 saniyedir. Sunucu yeniden başlarsa gönderilmiş ancak kullanılmamış kodlar yenilenmelidir.
 5. `docker compose up -d --build` komutu kalıcı birimle tek kopya başlatır. Ters vekilin hedefi `http://127.0.0.1:4876` olur. Docker kullanmadan çalıştırmak için `npm ci --omit=dev --ignore-scripts` ve `npm start` kullanın. Bu durumda hedef port .env içindeki PORT değeridir. Uygulama portuna yalnızca ters vekilin erişmesine izin verin.
-6. Tek ve güvenilir bir ters vekil varsa, istemci IP bilgisini vekil kendisi belirliyorsa ve doğrudan erişim kapalıysa `TRUST_PROXY=1` ayarlanabilir. Aynı IP üzerinden dakikada en fazla 600 kod isteği kabul edilir. SMTP sağlayıcısının etkinlikteki toplu gönderim kapasitesini ayrıca kontrol edin.
-7. Canlı yayın öncesinde gerçek çalışan ve moderatör adresleriyle giriş, e-posta teslimi, mobil QR, sesli okuma, rol ayrımı, bağlantı kesilmesi, tur tamamlama, rapor ve temizlik için prova yapın. Sağlık uç noktası `/tombala/health` uygulamanın yanıt verdiğini gösterir. SMTP teslimatını ölçmez.
+6. Tek ve güvenilir bir ters vekil varsa, istemci IP bilgisini vekil kendisi belirliyorsa ve doğrudan erişim kapalıysa `TRUST_PROXY=1` ayarlanabilir. Aynı IP üzerinden dakikada en fazla 600 kod isteği kabul edilir. Mevcut gönderenin diğer site trafiğiyle paylaşılan gönderim kotasını ve eşzamanlı istek kapasitesini kontrol edin.
+7. Canlı yayın öncesinde gerçek çalışan ve moderatör adresleriyle giriş, e-posta teslimi, mobil QR, sesli okuma, rol ayrımı, bağlantı kesilmesi, tur tamamlama, rapor ve temizlik için prova yapın. Sağlık uç noktası `/tombala/health` uygulamanın yanıt verdiğini gösterir. E-posta teslimatını ölçmez.
 
 ### bgts.com/tombala yönlendirmesi
 

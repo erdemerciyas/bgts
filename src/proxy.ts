@@ -113,8 +113,9 @@ function rewriteWithPathname(
 
 export function proxy(request: NextRequest) {
   const rawPathname = stripBasePath(request.nextUrl.pathname);
-  // Oyun için /tr öneki ekleme. Diğer adreslerin dil ve yetki kontrolleri değişmez.
-  if (matchesPath(rawPathname, '/tombala')) return NextResponse.next();
+  // Yalnızca ayrı oyun sunucusu kendi /tombala yolunu kullanır.
+  // Önizleme de diğer sayfalar gibi varsayılan dil yönlendirmesinden geçer.
+  if (process.env.TOMBALA_ORIGIN && matchesPath(rawPathname, '/tombala')) return NextResponse.next();
   // Canlı alan adında (bgts.com) yalnızca /tr/* bu uygulamaya yönleniyor; kök /api/* WordPress'e düşüyor.
   // Bu yüzden istemci API çağrıları /tr/api/* ile yapılır ve burada /api/*'ye rewrite edilir.
   const isApiAlias = rawPathname.startsWith('/tr/api/');

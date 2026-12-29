@@ -45,4 +45,4 @@ next-env.d.ts
 .git-commit-msg.tmp
 
 # Üretilen Tombala önizlemesi
-/public/tombala/
+/public/tr/tombala/

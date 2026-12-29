@@ -1,7 +1,7 @@
 const { chromium } = require('playwright');
 const assert = require('node:assert/strict');
 async function run() {
-  const url = process.argv[2] || 'http://127.0.0.1:3107/tombala';
+  const url = process.argv[2] || 'http://127.0.0.1:4877/tombala';
   const browser = await chromium.launch({
     channel: process.env.BROWSER || 'chrome',
     args: ['--disable-webgl'],
@@ -18,7 +18,13 @@ async function run() {
       if (r.url().includes('/tombala/') && r.status() >= 400)
         errors.push(r.status() + ' ' + r.url());
     });
+    const origin = new URL(url).origin;
+    const redirect = await p.request.get(origin + '/tombala', { maxRedirects: 0 });
+    assert.equal(redirect.status(), 307);
+    assert.equal(new URL(redirect.headers().location, origin).pathname, '/tr/tombala');
     const result = await p.goto(url);
+    assert.equal(new URL(p.url()).pathname, '/tr/tombala');
+    assert.equal(await p.locator('base').getAttribute('href'), '/tr/tombala/');
     assert.equal(result.status(), 200);
     const button = (name) => p.getByRole('button', { name, exact: true });
     await button('Deneme masasına katıl').click();

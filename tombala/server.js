@@ -6,8 +6,14 @@ const qr = require('qrcode');
 const { apply, tick, check } = require('./game');
 const { open } = require('./store');
 const { setupAuth } = require('./auth');
+const { createMail, hasGmail } = require('./mail');
 function create(env = process.env) {
-  const dev = env.NODE_ENV !== 'production' && !env.PUBLIC_URL && !env.SMTP_HOST;
+  const dev =
+    env.NODE_ENV !== 'production' &&
+    !env.PUBLIC_URL &&
+    !env.SMTP_HOST &&
+    !env.MAIL_PROVIDER &&
+    !hasGmail(env);
   const port = Number(env.PORT || (dev ? 4876 : 3000));
   const local = 'http://127.0.0.1:' + port;
   const configured = dev ? local + (env.DEV_BASE_PATH || '') : env.PUBLIC_URL;
@@ -24,11 +30,8 @@ function create(env = process.env) {
     (configured !== publicUrl && configured !== publicUrl + '/')
   )
     throw Error('PUBLIC_URL örneği https://bgts.com/tombala');
-  if (
-    !dev &&
-    (!env.ADMIN_EMAILS || !env.SMTP_HOST || !env.SMTP_USER || !env.SMTP_PASS || !env.SMTP_FROM)
-  )
-    throw Error('SMTP ve ADMIN_EMAILS ayarları gerekli.');
+  if (!dev && !env.ADMIN_EMAILS) throw Error('ADMIN_EMAILS ayarı gerekli.');
+  const sendMail = dev ? null : createMail(env);
   const store = open(
     env.DB_PATH || path.join(__dirname, 'data', dev ? 'deneme.sqlite' : 'tombala.sqlite'),
   );
@@ -90,7 +93,7 @@ function create(env = process.env) {
       '/fonts/' + font,
       express.static(path.join(__dirname, 'node_modules/@fontsource-variable', font, 'files')),
     );
-  const expire = setupAuth(routes, store, env, dev, basePath, (key) => {
+  const expire = setupAuth(routes, store, env, dev, basePath, sendMail, (key) => {
     for (const c of clients) if (c.key === key) c.res.end();
   });
   const admin = (req, res, next) =>
