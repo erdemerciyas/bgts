@@ -1,0 +1,9 @@
+*
+!package.json
+!package-lock.json
+!server.js
+!auth.js
+!game.js
+!store.js
+!public/
+!public/**

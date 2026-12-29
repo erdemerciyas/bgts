@@ -1,0 +1,15 @@
+services:
+  tombala:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      DB_PATH: /app/data/tombala.sqlite
+    ports:
+      - "127.0.0.1:4876:3000"
+    volumes:
+      - tombala_data:/app/data
+volumes:
+  tombala_data:

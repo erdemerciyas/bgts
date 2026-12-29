@@ -1206,3 +1206,8 @@ Dil değiştirici (`Header`, `MobileNav`) `switchLocalePath()` ile aynı sayfan�
 Bu proje özel (private) bir projedir. Tüm hakları saklıdır.
 
 © 2026 BGTS — Business & Global Technology Solutions
+
+
+## BGTS Tombala
+
+[Tombala kurulumu ve test akışı](tombala/OKU.md) Vercel önizlemesini ve şirket sunucusundaki ortak masayı açıklar.

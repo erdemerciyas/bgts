@@ -15,6 +15,8 @@ const eslintConfig = defineConfig([
   globalIgnores([
     // Default ignores of eslint-config-next:
     ".next/**",
+    "public/tombala/**",
+    "tombala/**", // standalone Node project
     "out/**",
     "build/**",
     "next-env.d.ts",

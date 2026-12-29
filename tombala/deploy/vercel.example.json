@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/tombala",
+      "destination": "https://game-origin.example.org/tombala"
+    },
+    {
+      "source": "/tombala/:path*",
+      "destination": "https://game-origin.example.org/tombala/:path*"
+    }
+  ]
+}

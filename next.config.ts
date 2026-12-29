@@ -4,6 +4,13 @@ const basePath = process.env.NEXT_PUBLIC_BASE_PATH?.replace(/\/$/, "") || "";
 // React dev modu eval() kullanir; CSP'de unsafe-eval sadece development'ta acilir.
 const isDev = process.env.NODE_ENV === "development";
 
+// Canlı masada kaynak, sabit ve yalnızca bu oyuna ayrılmış bir HTTPS sunucusudur.
+const gameOrigin = process.env.TOMBALA_ORIGIN?.replace(/\/$/, "");
+if (gameOrigin && (!gameOrigin.startsWith("https://") || new URL(gameOrigin).origin !== gameOrigin)) {
+  throw new Error("TOMBALA_ORIGIN için yol içermeyen bir HTTPS adresi girin");
+}
+const gamePreview = !gameOrigin && (process.env.VERCEL_ENV === "preview" || process.env.TOMBALA_PREVIEW === "1");
+
 const nextConfig: NextConfig = {
   ...(process.env.BGTS_BUILD_DIR
     ? { distDir: process.env.BGTS_BUILD_DIR }
@@ -36,6 +43,12 @@ const nextConfig: NextConfig = {
   },
   async rewrites() {
     return [
+      ...(gameOrigin
+        ? [
+            { source: "/tombala", destination: gameOrigin + "/tombala" },
+            { source: "/tombala/:path*", destination: gameOrigin + "/tombala/:path*" },
+          ]
+        : gamePreview ? [{ source: "/tombala", destination: "/tombala/index.html" }] : []),
       // Locale altından istenen manifest kök dosyaya yönlendirilir
       { source: "/tr/manifest.webmanifest", destination: "/manifest.webmanifest" },
       { source: "/eng/manifest.webmanifest", destination: "/manifest.webmanifest" },
@@ -44,6 +57,10 @@ const nextConfig: NextConfig = {
   },
   async headers() {
     return [
+      {
+        source: '/tombala/:path*',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow' }],
+      },
       {
         source: '/:path*',
         headers: [

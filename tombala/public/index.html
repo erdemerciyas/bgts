@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <base href="./" />
+    <title>BGTS Tombala</title>
+    <meta name="theme-color" content="#07152c" />
+    <link rel="icon" href="./ball.svg" />
+    <link rel="stylesheet" href="./style.css" />
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true"></div>
+    <header class="bar wrap">
+      <div class="brand">
+        <img src="./logo-beyaz.png" alt="BGTS" /><span id="wordmark" hidden>Tombala<b>!</b></span>
+      </div>
+      <nav aria-label="Oyun araçları">
+        <button id="help" aria-label="Nasıl oynanır?" class="tool">
+          <i data-i="circle-help"></i><span>Nasıl oynanır?</span>
+        </button>
+        <button id="sound" class="tool" aria-pressed="false" title="Sesi aç" aria-label="Sesi aç">
+          <i data-i="volume-x"></i><span>Sesi aç</span>
+        </button>
+        <button id="full" class="tool square" title="Tam ekran" aria-label="Tam ekran">
+          <i data-i="maximize"></i>
+        </button>
+        <button id="logout" hidden class="tool square" title="Çıkış yap" aria-label="Çıkış yap">
+          <i data-i="log-out"></i>
+        </button>
+      </nav>
+    </header>
+    <main>
+      <section id="welcome" class="wrap">
+        <div class="intro">
+          <div class="kicker"><span class="dot"></span> CANLI &nbsp;·&nbsp; ÇOK OYUNCULU</div>
+          <h1>
+            Tombala<span>!<b></b></span>
+          </h1>
+          <p class="tagline">Kartını kap, sayıları yakala, ödülleri kazan!</p>
+          <form id="access">
+            <div id="address">
+              <label for="email">Şirket e-postan</label>
+              <div class="entry">
+                <i data-i="mail"></i
+                ><input
+                  required
+                  id="email"
+                  type="email"
+                  autocomplete="email"
+                  placeholder="ad.soyad@bgts.com.tr"
+                  maxlength="78"
+                  spellcheck="false"
+                  autocapitalize="none"
+                />
+              </div>
+            </div>
+            <div id="verify" hidden>
+              <button type="button" class="plain" id="back">
+                <i data-i="arrow-left"></i> E-postayı değiştir
+              </button>
+              <p id="recipient"></p>
+              <label for="code">6 haneli giriş kodu</label>
+              <input
+                id="code"
+                inputmode="numeric"
+                autocomplete="one-time-code"
+                maxlength="6"
+                pattern="[0-9]{6}"
+                placeholder="000000"
+                disabled
+                required
+              />
+              <small id="demo" hidden></small>
+            </div>
+            <button class="primary" id="submit" disabled>
+              <span>Giriş kodu gönder</span><i data-i="arrow-right"></i>
+            </button>
+            <p id="authError" class="err" role="alert"></p>
+            <button type="button" class="plain" hidden id="resend">Kodu tekrar gönder</button>
+            <small class="hint"
+              ><i data-i="lock-keyhole"></i>Yalnızca @bgts.com.tr ve @bgts.com adresleriyle</small
+            >
+          </form>
+        </div>
+        <div id="hero">
+          <div id="machine">
+            <button
+              id="scene"
+              aria-label="Tombala küresini karıştır"
+              title="Küreyi karıştır"
+            ></button>
+          </div>
+        </div>
+      </section>
+      <section id="table" class="wrap" hidden>
+        <div class="toolbar">
+          <div class="row">
+            <span class="status"
+              ><span class="dot"></span><span id="connection" role="status">Bağlanıyor</span></span
+            ><span id="round"></span><span id="total"></span>
+          </div>
+          <div class="row" id="adminTools" hidden>
+            <button id="invite"><i data-i="qr-code"></i>Davet</button
+            ><button id="history"><i data-i="history"></i>Geçmiş</button
+            ><button class="accent" id="control"><i data-i="settings-2"></i>Moderatör</button>
+          </div>
+        </div>
+        <div id="problem" role="alert" hidden></div>
+        <section id="panel" class="panel" hidden>
+          <h2>
+            Moderatör masası<button id="hidePanel" aria-label="Paneli gizle" class="plain">
+              <i data-i="x"></i>
+            </button>
+          </h2>
+          <div class="settings">
+            <label
+              >Çekiliş hızı<select id="speed">
+                <option value="0">Elle çek</option>
+                <option value="3">3 saniye</option>
+                <option value="5">5 saniye</option>
+                <option value="7" selected>7 saniye</option>
+                <option value="10">10 saniye</option>
+                <option value="15">15 saniye</option>
+              </select></label
+            >
+            <label
+              >1. çinko ödülü<input id="prize0" placeholder="İsteğe bağlı" maxlength="48"
+            /></label>
+            <label
+              >2. çinko ödülü<input id="prize1" placeholder="İsteğe bağlı" maxlength="48"
+            /></label>
+            <label
+              >Tombala ödülü<input id="prize2" placeholder="İsteğe bağlı" maxlength="48"
+            /></label>
+          </div>
+          <div class="row" id="actions"></div>
+        </section>
+        <div class="layout">
+          <section class="panel draw">
+            <div id="machineDock"></div>
+            <div class="number">
+              <span class="eyebrow" id="phase"></span
+              ><strong id="current" aria-live="polite"></strong><span id="clock"></span>
+            </div>
+            <div class="trail">
+              <span id="line" aria-hidden="true"></span>
+              <span>Son sayılar</span>
+              <div id="trail"></div>
+              <button
+                aria-pressed="false"
+                aria-label="Sahneyi büyüt"
+                title="Sahneyi büyüt"
+                id="stageSize"
+                class="plain"
+              >
+                <i data-i="maximize"></i>
+              </button>
+            </div>
+          </section>
+          <section class="panel ticket">
+            <h2><i data-i="ticket"></i>Kartım<span id="nickname"></span></h2>
+            <div id="joinBox">
+              <h3>Masaya katıl</h3>
+              <p id="joinInfo"></p>
+              <form id="join">
+                <input
+                  id="nick"
+                  aria-label="Görünen adın"
+                  maxlength="28"
+                  placeholder="Adın ve soyadın"
+                  required
+                /><button class="primary">Katıl<i data-i="arrow-right"></i></button>
+              </form>
+            </div>
+            <div id="myCard"></div>
+            <div class="progress" id="progress"></div>
+            <div class="row">
+              <span id="tip"></span><button id="leave" class="plain" hidden>Masadan ayrıl</button>
+            </div>
+          </section>
+          <section class="panel boardbox">
+            <h2><i data-i="hash"></i>Çekilen sayılar<span id="count"></span></h2>
+            <div id="board"></div>
+          </section>
+          <section class="panel awards">
+            <h2><i data-i="trophy"></i>Ödüller</h2>
+            <div id="awards"></div>
+          </section>
+        </div>
+        <section class="panel people">
+          <h2>
+            <i data-i="users"></i>Oyuncular<span id="peopleCount"></span
+            ><input id="search" type="search" placeholder="Oyuncu ara" aria-label="Oyuncu ara" />
+          </h2>
+          <div id="cards"></div>
+          <button id="more" hidden>Daha fazla göster</button>
+        </section>
+      </section>
+    </main>
+    <footer class="wrap"><span>© BGTS</span><span id="mode"></span></footer>
+    <dialog id="modal" aria-labelledby="title">
+      <h2 id="title"></h2>
+      <button class="plain close" aria-label="Kapat"><i data-i="x"></i></button>
+      <div id="content"></div>
+    </dialog>
+    <div id="toast" hidden role="status"></div>
+    <div id="win" hidden role="status"></div>
+    <noscript>Oyuna katılmak için JavaScript'i aç.</noscript>
+  </body>
+</html>
